@@ -3,6 +3,37 @@
     <channel>
         <title>MacBreeze</title>
         <item>
+            <title>1.0.30</title>
+            <pubDate>Sat, 12 Dec 2026 13:41:28 +0900</pubDate>
+            <sparkle:version>213</sparkle:version>
+            <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>Improved</h3>
+<ul>
+<li>Hold Option and drag a profile onto another row on the Profiles page to make a copy of it. The copy is only saved: your fans and your active profile stay as they are.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Editing the fan curve of one app automation changed the curve of every other app. Each app now keeps its own curve, and cancelling an edit puts the curve back as it was. Automations you already have start from the curve they were using, so nothing changes until you edit one.</li>
+</ul>]]></description>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.30.dmg" length="3764024" type="application/octet-stream" sparkle:edSignature="GeOXCVrozC8OpnRJWlOsS0IDsRZjeFvv6EkeuiU+zrLiKkYRD4PNi6Pdlrp1+dkKG8L0LJBUhPbkEaYKFezzCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-211.delta" sparkle:deltaFrom="211" length="309570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TmJ0LGDGJ/DNSuaoa55zvoukafGljBD2pzE+r99tHKDf3dNLB4Fj4B8E/Tuahw5TmDIA2wBvWklpP4imcJ2MDw=="/>
+                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-207.delta" sparkle:deltaFrom="207" length="396418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k/JZ2supjire4PBWoXL60O2vdYYkGmtlnczem5RYUAbe0OGeiVPPPJyLVLWe0ghIak1YNC2Ik/CjUhL5jKBlAQ=="/>
+                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-205.delta" sparkle:deltaFrom="205" length="464838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0oGt3KIYGfM2gWJxGHrg/PvhYtivwy4s9t/24BzVqYwvFcP1aAeL1wKltvLwpHZXgTTFOlXDKYDNLSd6yhjUAg=="/>
+                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-202.delta" sparkle:deltaFrom="202" length="507538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BtlcI3JFSnTiAqXWsyLallViXaIoC87Punk02iAgyU6vemhEKUGT6GY4Y1J3m/BQC6XJQcHMS5T6KizDV1/HCg=="/>
+                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-200.delta" sparkle:deltaFrom="200" length="571462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sPwJ5YTBjOmuzKopcW4LLJKPVXhPnTyZSzSSO0zoIFDc5F/6deZSDIO/mRXK3PUZRztqF6mfEZr6GE4g4bobAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.29</title>
             <pubDate>Fri, 20 Nov 2026 01:12:22 +0900</pubDate>
             <sparkle:version>211</sparkle:version>
@@ -26,14 +57,7 @@
 <li>MacBreeze could quit by itself on macOS 27 after running for many hours. The cause was in how the menu bar item was drawn.</li>
 <li>A sensor reporting a nonsense value can no longer stop the app or the fan helper.</li>
 </ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.29.dmg" length="3761718" type="application/octet-stream" sparkle:edSignature="aElNIkz8/eQYNnkvX5G/XLH7BMIQkbvMNZWeqzFEdOE4Sb2bA0iVBuwjAWxqfmkADjLdRZjIFgPTctw2muaTDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze211-207.delta" sparkle:deltaFrom="207" length="339734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lm/8qy4stf/Nmt/n32Z1zFUQed/+xoy249LdvIIW3s72JaGEVFZ27eHKNg1lUsYtGbj9uED3LhVHmpEzOX6dCg=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze211-205.delta" sparkle:deltaFrom="205" length="417074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oOMc8bQ7nQ77HCTAdgzB/2gsvCQucGzciZXu6eBaozj+FUvUGkT88pT+sVB08/li56hdONqctSXcWDQMp7RICw=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze211-202.delta" sparkle:deltaFrom="202" length="457894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9R2f1R7iq16/uk8dVex17Z3prMBB6Q65OlxWa5zrzS+bL70O/DSZqzXGXxSGLDekQScsTAXPxQy6glrlf0HpAQ=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze211-200.delta" sparkle:deltaFrom="200" length="541222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kahnP9GjKVdBzIyTsRKgTNt03KhpJnsO8vqow797K5JJzInKvAXt+5IweyiFjtLZyVRtQgP4cJPJfLYdwgMCBQ=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze211-197.delta" sparkle:deltaFrom="197" length="582786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0bnLVKaX1u9mI+U2JmQAtXhN++88tMc1lAZPG/xdDwW3QGgodBy2I9OgDLZsuliHxX8/YZH3IMZp9kaYhR4YDg=="/>
-            </sparkle:deltas>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.29.dmg" length="3761718" type="application/octet-stream"/>
         </item>
         <item>
             <title>1.0.28</title>
@@ -60,33 +84,7 @@
 <ul>
 <li>Right click on the menu bar item now lists your profiles too.</li>
 </ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.28.dmg" length="3757213" type="application/octet-stream" sparkle:edSignature="XsovYGBMoBZq6S0fGSIO3cwA3a6AGFPYVxKF/TulxuqGGNTv7OozXsuu9RVgnpgFSWsSTJ2bN1gkF4qJc5FxAg=="/>
-        </item>
-        <item>
-            <title>1.0.27</title>
-            <pubDate>Wed, 18 Nov 2026 19:05:08 +0900</pubDate>
-            <sparkle:version>205</sparkle:version>
-            <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
-  h3 { font-size: 13px; margin: 14px 0 6px; }
-  h3:first-child { margin-top: 0; }
-  ul { margin: 6px 0; padding-left: 20px; }
-  li { margin-bottom: 5px; }
-  p { margin: 6px 0; }
-</style>
-<h3>Improved</h3>
-<ul>
-<li>The menu bar panel now sits flat under the menu bar, like the Mac&#x27;s own Wi-Fi and Battery panels: no arrow, and the system&#x27;s see-through background in place of the solid one.</li>
-<li>Press Esc to close the panel. It also closes when you switch desktop.</li>
-<li>Opening the panel no longer takes you away from the app you are working in.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>After an Auto-Blast safety trip, fans on a curve or a Manual speed ease down to that speed and stay there. Before, they eased all the way down to their minimum and were handed back to macOS, so for about half a minute they could run far below your curve. Under a steady heavy load that let the Mac heat up again and trip Auto-Blast again, over and over.</li>
-</ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.27.dmg" length="3674786" type="application/octet-stream" sparkle:edSignature="ZY3Se5DNdY1m0f7WLEEE+gNsQUwcu1nbCnxPVc8vQbfyKdn7qsFK8Wh/xTO7K8DaPWk88ZAhp/cp9OXny404Cg=="/>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.28.dmg" length="3757213" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
