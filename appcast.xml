@@ -25,13 +25,6 @@
 <li>Editing the fan curve of one app automation changed the curve of every other app. Each app now keeps its own curve, and cancelling an edit puts the curve back as it was. Automations you already have start from the curve they were using, so nothing changes until you edit one.</li>
 </ul>]]></description>
             <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.30.dmg" length="3764024" type="application/octet-stream" sparkle:edSignature="GeOXCVrozC8OpnRJWlOsS0IDsRZjeFvv6EkeuiU+zrLiKkYRD4PNi6Pdlrp1+dkKG8L0LJBUhPbkEaYKFezzCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-211.delta" sparkle:deltaFrom="211" length="309570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TmJ0LGDGJ/DNSuaoa55zvoukafGljBD2pzE+r99tHKDf3dNLB4Fj4B8E/Tuahw5TmDIA2wBvWklpP4imcJ2MDw=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-207.delta" sparkle:deltaFrom="207" length="396418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k/JZ2supjire4PBWoXL60O2vdYYkGmtlnczem5RYUAbe0OGeiVPPPJyLVLWe0ghIak1YNC2Ik/CjUhL5jKBlAQ=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-205.delta" sparkle:deltaFrom="205" length="464838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0oGt3KIYGfM2gWJxGHrg/PvhYtivwy4s9t/24BzVqYwvFcP1aAeL1wKltvLwpHZXgTTFOlXDKYDNLSd6yhjUAg=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-202.delta" sparkle:deltaFrom="202" length="507538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BtlcI3JFSnTiAqXWsyLallViXaIoC87Punk02iAgyU6vemhEKUGT6GY4Y1J3m/BQC6XJQcHMS5T6KizDV1/HCg=="/>
-                <enclosure url="https://macbreeze.app/downloads/MacBreeze213-200.delta" sparkle:deltaFrom="200" length="571462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sPwJ5YTBjOmuzKopcW4LLJKPVXhPnTyZSzSSO0zoIFDc5F/6deZSDIO/mRXK3PUZRztqF6mfEZr6GE4g4bobAw=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>1.0.29</title>
