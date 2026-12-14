@@ -3,6 +3,39 @@
     <channel>
         <title>MacBreeze</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Tue, 15 Dec 2026 00:23:06 +0900</pubDate>
+            <sparkle:version>218</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>New</h3>
+<ul>
+<li>One app automation can now cover several apps. Press Edit on it, then Add app. The free version stays at one automation with one app.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>App automations now send their Auto, Manual or Sensor setting to the fans. Before, the screen said the automation was in charge but the fans did not change.</li>
+<li>Editing an automation for an app that is not holding the fans no longer changes your fan speed.</li>
+<li>Saving changes to a running automation now takes effect at once.</li>
+<li>A profile shows Active only while the fans still follow it, so you can turn it back on after changing the fans by hand.</li>
+<li>Blast&#x27;s full speed is no longer saved as your own setting, and changes you make during Blast are kept.</li>
+<li>Quitting MacBreeze during an automation or an edit no longer replaces your fan curve with the temporary one.</li>
+<li>Importing a damaged settings file no longer wipes your profiles and automations.</li>
+<li>The fan helper now follows every processor temperature sensor all the time, not one for about a minute.</li>
+<li>The fan helper no longer freezes for minutes, leaves a fan forced when it is stopped, or accepts speeds your fans cannot run.</li>
+<li>The Safety page and the fan curve editor use your temperature unit.</li>
+</ul>]]></description>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.dmg" length="3935371" type="application/octet-stream" sparkle:edSignature="KX45N6f9HlOLzDpEkH3+yVHU+nB6G8uZohjlLCblMtK4IpsbXwXAFSacuP5FUvh+FLE2jnmPyao46osTgsETCA=="/>
+        </item>
+        <item>
             <title>1.0.31</title>
             <pubDate>Sat, 12 Dec 2026 15:37:50 +0900</pubDate>
             <sparkle:version>215</sparkle:version>
@@ -51,32 +84,6 @@
 <li>Editing the fan curve of one app automation changed the curve of every other app. Each app now keeps its own curve, and cancelling an edit puts the curve back as it was. Automations you already have start from the curve they were using, so nothing changes until you edit one.</li>
 </ul>]]></description>
             <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.30.dmg" length="3764024" type="application/octet-stream" sparkle:edSignature="GeOXCVrozC8OpnRJWlOsS0IDsRZjeFvv6EkeuiU+zrLiKkYRD4PNi6Pdlrp1+dkKG8L0LJBUhPbkEaYKFezzCQ=="/>
-        </item>
-        <item>
-            <title>1.0.29</title>
-            <pubDate>Fri, 20 Nov 2026 01:12:22 +0900</pubDate>
-            <sparkle:version>211</sparkle:version>
-            <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
-  h3 { font-size: 13px; margin: 14px 0 6px; }
-  h3:first-child { margin-top: 0; }
-  ul { margin: 6px 0; padding-left: 20px; }
-  li { margin-bottom: 5px; }
-  p { margin: 6px 0; }
-</style>
-<h3>Improved</h3>
-<ul>
-<li>A held press on the menu bar item now does one thing. The full panel stays open: slide to a button or a profile and let go. The short list that took the panel&#x27;s place after half a second is gone, because two different things on one long press was one too many.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>An app automation added while its app is already open now takes over at once. Before, it did nothing until that app was quit and opened again: no app icon in the menu bar, and your profile still shown as the one in charge.</li>
-<li>MacBreeze could quit by itself on macOS 27 after running for many hours. The cause was in how the menu bar item was drawn.</li>
-<li>A sensor reporting a nonsense value can no longer stop the app or the fan helper.</li>
-</ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.29.dmg" length="3761718" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
