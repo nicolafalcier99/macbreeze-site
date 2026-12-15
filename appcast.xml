@@ -3,6 +3,28 @@
     <channel>
         <title>MacBreeze</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Tue, 15 Dec 2026 13:10:53 +0900</pubDate>
+            <sparkle:version>220</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>Fixed</h3>
+<ul>
+<li>Editing a profile that is not running the fans no longer changes your fan speed. Save stores the change for the next time you use that profile.</li>
+<li>If the profile or app automation you are editing starts running while you edit it, the fans follow your changes from that moment.</li>
+<li>Pressing Save right after switching a fan between Auto, Manual and Sensor now stores the mode you picked.</li>
+</ul>]]></description>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.1.dmg" length="3942133" type="application/octet-stream" sparkle:edSignature="rcWGiHYE4S9suACvtkuOMdAxDEt8lsSHLudOdiMvmLwAbvw8KbIST6BopcQY7HGAaUz7MRbma/ecJABuuLrbCw=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Tue, 15 Dec 2026 00:23:06 +0900</pubDate>
             <sparkle:version>218</sparkle:version>
@@ -60,30 +82,6 @@
 <li>The note above the curve while editing an automation said the curve was shared by every app. It is saved for that app only, and now says so.</li>
 </ul>]]></description>
             <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.31.dmg" length="3802235" type="application/octet-stream" sparkle:edSignature="ra4f+Fddldu1U8l9B6R+YeiAOd+rrSdzAe7p4i4tqqjFyVki0AaLWvv4MDWQuySR338lRFNCSVusfVEywIJ+Cw=="/>
-        </item>
-        <item>
-            <title>1.0.30</title>
-            <pubDate>Sat, 12 Dec 2026 13:41:28 +0900</pubDate>
-            <sparkle:version>213</sparkle:version>
-            <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
-  h3 { font-size: 13px; margin: 14px 0 6px; }
-  h3:first-child { margin-top: 0; }
-  ul { margin: 6px 0; padding-left: 20px; }
-  li { margin-bottom: 5px; }
-  p { margin: 6px 0; }
-</style>
-<h3>Improved</h3>
-<ul>
-<li>Hold Option and drag a profile onto another row on the Profiles page to make a copy of it. The copy is only saved: your fans and your active profile stay as they are.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>Editing the fan curve of one app automation changed the curve of every other app. Each app now keeps its own curve, and cancelling an edit puts the curve back as it was. Automations you already have start from the curve they were using, so nothing changes until you edit one.</li>
-</ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.30.dmg" length="3764024" type="application/octet-stream" sparkle:edSignature="GeOXCVrozC8OpnRJWlOsS0IDsRZjeFvv6EkeuiU+zrLiKkYRD4PNi6Pdlrp1+dkKG8L0LJBUhPbkEaYKFezzCQ=="/>
         </item>
     </channel>
 </rss>
