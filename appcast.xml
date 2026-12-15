@@ -3,6 +3,36 @@
     <channel>
         <title>MacBreeze</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Tue, 15 Dec 2026 23:27:12 +0900</pubDate>
+            <sparkle:version>222</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>Improved</h3>
+<ul>
+<li>Auto-Blast now waits for heat that lasts. It runs the fans at full speed after 16 seconds at your trigger temperature, after 4 seconds at 8 °C (14 °F) above it, or at once when macOS reports heavy heat. Short bursts of heat during heavy work no longer set it off.</li>
+<li>After you quit MacBreeze, the fan helper stops reading the sensors as soon as macOS has the fans back.</li>
+<li>The Profiles and App Automations pages no longer redraw every 2 seconds.</li>
+<li>The Manual slider shows the speed each fan is set to, also after a profile or an app automation changed it. During Auto-Blast, each fan shows the mode you chose instead of Manual.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>An app automation that started during Auto-Blast no longer leaves the fans at full speed after its app quits, and a profile saved during Auto-Blast no longer stores full speed as your setting.</li>
+<li>Pasting a wrong license key no longer switches off your trial or Pro.</li>
+<li>A fan curve with fewer than four points, from an old save or an imported settings file, used to hold the fans at their lowest speed. MacBreeze now uses the standard curve in its place.</li>
+<li>MacBreeze no longer waits forever for a fan helper that stopped answering.</li>
+</ul>]]></description>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.2.dmg" length="3975669" type="application/octet-stream" sparkle:edSignature="+dqRA0Wrk/Zmag1h+pGC6czsjgCE3nam9Z3rQiZjIpc/iaKdpYFUjEFo3UJyEQrY+4Wq2rsrU7xI23XGEanTAg=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Tue, 15 Dec 2026 13:10:53 +0900</pubDate>
             <sparkle:version>220</sparkle:version>
@@ -56,32 +86,6 @@
 <li>The Safety page and the fan curve editor use your temperature unit.</li>
 </ul>]]></description>
             <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.dmg" length="3935371" type="application/octet-stream" sparkle:edSignature="KX45N6f9HlOLzDpEkH3+yVHU+nB6G8uZohjlLCblMtK4IpsbXwXAFSacuP5FUvh+FLE2jnmPyao46osTgsETCA=="/>
-        </item>
-        <item>
-            <title>1.0.31</title>
-            <pubDate>Sat, 12 Dec 2026 15:37:50 +0900</pubDate>
-            <sparkle:version>215</sparkle:version>
-            <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
-  h3 { font-size: 13px; margin: 14px 0 6px; }
-  h3:first-child { margin-top: 0; }
-  ul { margin: 6px 0; padding-left: 20px; }
-  li { margin-bottom: 5px; }
-  p { margin: 6px 0; }
-</style>
-<h3>Improved</h3>
-<ul>
-<li>Hold Option and drag a profile onto empty space on the Profiles page to make a copy of it. Dragging an app automation onto empty space opens the app picker, and the app you choose gets a copy of its fan settings. Letting go over another row does nothing.</li>
-<li>Hold Shift when you click the trash button to delete a profile or an automation without being asked first.</li>
-<li>Editing an app automation now opens its fan curve straight away, keeps you on that page until you press Save or Cancel, and has a Change app button if the settings belong to a different app.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>The note above the curve while editing an automation said the curve was shared by every app. It is saved for that app only, and now says so.</li>
-</ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.0.31.dmg" length="3802235" type="application/octet-stream" sparkle:edSignature="ra4f+Fddldu1U8l9B6R+YeiAOd+rrSdzAe7p4i4tqqjFyVki0AaLWvv4MDWQuySR338lRFNCSVusfVEywIJ+Cw=="/>
         </item>
     </channel>
 </rss>

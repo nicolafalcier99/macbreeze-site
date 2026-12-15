@@ -1,0 +1,22 @@
+<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>Improved</h3>
+<ul>
+<li>Auto-Blast now waits for heat that lasts. It runs the fans at full speed after 16 seconds at your trigger temperature, after 4 seconds at 8 °C (14 °F) above it, or at once when macOS reports heavy heat. Short bursts of heat during heavy work no longer set it off.</li>
+<li>After you quit MacBreeze, the fan helper stops reading the sensors as soon as macOS has the fans back.</li>
+<li>The Profiles and App Automations pages no longer redraw every 2 seconds.</li>
+<li>The Manual slider shows the speed each fan is set to, also after a profile or an app automation changed it. During Auto-Blast, each fan shows the mode you chose instead of Manual.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>An app automation that started during Auto-Blast no longer leaves the fans at full speed after its app quits, and a profile saved during Auto-Blast no longer stores full speed as your setting.</li>
+<li>Pasting a wrong license key no longer switches off your trial or Pro.</li>
+<li>A fan curve with fewer than four points, from an old save or an imported settings file, used to hold the fans at their lowest speed. MacBreeze now uses the standard curve in its place.</li>
+<li>MacBreeze no longer waits forever for a fan helper that stopped answering.</li>
+</ul>
