@@ -3,6 +3,30 @@
     <channel>
         <title>MacBreeze</title>
         <item>
+            <title>1.1.3</title>
+            <pubDate>Thu, 17 Dec 2026 12:13:11 +0900</pubDate>
+            <sparkle:version>224</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>Fixed</h3>
+<ul>
+<li>After an update, or whenever the fan helper restarted, fans set to Sensor could stay on macOS&#x27;s own fan control instead of following your curve. On a cool Mac this could go on for minutes. They now return to your curve within seconds.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>When your Mac wakes from sleep, MacBreeze sends your Sensor curve to the fans again, as it already did for Manual speeds.</li>
+</ul>]]></description>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.3.dmg" length="3980329" type="application/octet-stream" sparkle:edSignature="cjtBs9iaPQLa0MudfHyU2SxlYhSTRqmM/dwPtnJZND/l1qjMA0n3ZRt9Bl+cHEHJsgAEZJt8dNMlgi19GJ5GAA=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Tue, 15 Dec 2026 23:27:12 +0900</pubDate>
             <sparkle:version>222</sparkle:version>
@@ -53,39 +77,6 @@
 <li>Pressing Save right after switching a fan between Auto, Manual and Sensor now stores the mode you picked.</li>
 </ul>]]></description>
             <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.1.dmg" length="3942133" type="application/octet-stream" sparkle:edSignature="rcWGiHYE4S9suACvtkuOMdAxDEt8lsSHLudOdiMvmLwAbvw8KbIST6BopcQY7HGAaUz7MRbma/ecJABuuLrbCw=="/>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Tue, 15 Dec 2026 00:23:06 +0900</pubDate>
-            <sparkle:version>218</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
-  h3 { font-size: 13px; margin: 14px 0 6px; }
-  h3:first-child { margin-top: 0; }
-  ul { margin: 6px 0; padding-left: 20px; }
-  li { margin-bottom: 5px; }
-  p { margin: 6px 0; }
-</style>
-<h3>New</h3>
-<ul>
-<li>One app automation can now cover several apps. Press Edit on it, then Add app. The free version stays at one automation with one app.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>App automations now send their Auto, Manual or Sensor setting to the fans. Before, the screen said the automation was in charge but the fans did not change.</li>
-<li>Editing an automation for an app that is not holding the fans no longer changes your fan speed.</li>
-<li>Saving changes to a running automation now takes effect at once.</li>
-<li>A profile shows Active only while the fans still follow it, so you can turn it back on after changing the fans by hand.</li>
-<li>Blast&#x27;s full speed is no longer saved as your own setting, and changes you make during Blast are kept.</li>
-<li>Quitting MacBreeze during an automation or an edit no longer replaces your fan curve with the temporary one.</li>
-<li>Importing a damaged settings file no longer wipes your profiles and automations.</li>
-<li>The fan helper now follows every processor temperature sensor all the time, not one for about a minute.</li>
-<li>The fan helper no longer freezes for minutes, leaves a fan forced when it is stopped, or accepts speeds your fans cannot run.</li>
-<li>The Safety page and the fan curve editor use your temperature unit.</li>
-</ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.dmg" length="3935371" type="application/octet-stream" sparkle:edSignature="KX45N6f9HlOLzDpEkH3+yVHU+nB6G8uZohjlLCblMtK4IpsbXwXAFSacuP5FUvh+FLE2jnmPyao46osTgsETCA=="/>
         </item>
     </channel>
 </rss>
