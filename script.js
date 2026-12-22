@@ -1119,10 +1119,10 @@ async function copyText(text) {
 if (onPhone) {
   const label = "Send to my Mac";
   const links = [...document.querySelectorAll(".download-link")];
-  const announcer = document.createElement("p");
+  const announcer = document.createElement("div"); // a p would bring its margins and leave a strip under the footer
   announcer.className = "holiday-sr-only";
   announcer.setAttribute("role", "status");
-  document.body.append(announcer);
+  (document.querySelector("main") || document.body).append(announcer);
   let restore = 0;
 
   const report = (el, copied) => {
