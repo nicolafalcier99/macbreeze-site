@@ -45,7 +45,7 @@ const HOLIDAY = {
   code: "", // the Stripe promotion code, for example SNOW40
   prices: { single: "$9", pack4: "$27" },
   was: { single: "$15", pack4: "$45" },
-  banner: (code) => `Holiday sale: 40% off with code ${code}, through 25 December, New York time.`,
+  banner: (code) => `Holiday sale: 40% off with code ${code}, through December 25, New York time.`,
 };
 
 function newYorkMonthDay() {
@@ -1031,7 +1031,10 @@ if (holidayThemeOn) {
       apply();
     });
     apply();
-    row.before(toggle);
+    // at the end of the page's main part, so a screen reader finds it when it jumps from part to part
+    const main = document.querySelector("main");
+    if (main) main.append(toggle);
+    else row.before(toggle);
   }
 
   const side = (cls, small, big, flipped) => {
@@ -1135,6 +1138,12 @@ if (onPhone) {
   links.forEach((el) => {
     el.textContent = label;
     el.href = SITE_URL; // a long press must not lead to the Mac file either
+    el.setAttribute("role", "button"); // it does something here and leads nowhere
+    el.addEventListener("keydown", (e) => {
+      if (e.key !== " ") return; // Enter presses a link by itself, the space bar does not
+      e.preventDefault();
+      el.click();
+    });
     el.addEventListener("click", async (e) => {
       e.preventDefault();
       if (navigator.share) {
