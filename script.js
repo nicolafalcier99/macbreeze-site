@@ -34,16 +34,18 @@ const PAYMENT_LINKS = {
 };
 
 // Holiday sale: 40% off, 23 to 25 December, New York time. The sale only turns on once the
-// holiday Payment Links below are filled in, so the site never shows a price that checkout
-// would not charge. The theme still switches on for the same dates without them.
+// promotion code below is filled in, so the site never shows a price that checkout would not
+// charge: put a code here only after trying it on both checkout pages. In Stripe it runs out
+// later than the sale does here, so nobody who still saw the price is refused at the till.
+// The theme still switches on for the same dates without a code.
 const HOLIDAY = {
   month: 12,
   firstDay: 23,
   lastDay: 25,
-  links: { single: "", pack4: "" }, // paste the holiday Stripe Payment Link URLs here
+  code: "", // the Stripe promotion code, for example SNOW40
   prices: { single: "$9", pack4: "$27" },
   was: { single: "$15", pack4: "$45" },
-  banner: "Holiday sale: 40% off Pro and the 4-Pack until the end of 25 December, New York time.",
+  banner: (code) => `Holiday sale: 40% off with code ${code}, through 25 December, New York time.`,
 };
 
 function newYorkMonthDay() {
@@ -62,7 +64,7 @@ const inHolidayWindow = (() => {
   return today.month === HOLIDAY.month && today.day >= HOLIDAY.firstDay && today.day <= HOLIDAY.lastDay;
 })();
 const holidayThemeOn = inHolidayWindow || holidayPreview;
-const holidaySaleLive = Boolean(HOLIDAY.links.single && HOLIDAY.links.pack4) && holidayThemeOn;
+const holidaySaleLive = Boolean(HOLIDAY.code) && holidayThemeOn;
 
 // Holiday trees: pictures rendered needle by needle, loaded only while the theme is on.
 const holidayTree = (kind, flipped) => `<img src="images/holiday-tree-${kind}.webp" width="480" height="720" alt="" decoding="async"${flipped ? ' class="is-flipped"' : ""}>`;
@@ -1042,8 +1044,11 @@ if (holidayThemeOn) {
   document.body.append(side("holiday-side-left", "b", "a"), side("holiday-side-right", "c", "b", true));
 }
 
-function checkoutLinks() {
-  return holidaySaleLive ? HOLIDAY.links : PAYMENT_LINKS;
+// Stripe fills the code in by itself from this parameter, so nobody has to type it. A code Stripe
+// does not know is ignored there and the usual price is charged.
+function checkoutLink(product) {
+  const link = PAYMENT_LINKS[product];
+  return link && holidaySaleLive ? `${link}?prefilled_promo_code=${HOLIDAY.code}` : link;
 }
 
 if (holidaySaleLive) {
@@ -1058,14 +1063,14 @@ if (holidaySaleLive) {
     el.hidden = false;
   });
   document.querySelectorAll(".holiday-banner").forEach((el) => {
-    el.textContent = HOLIDAY.banner;
+    el.textContent = HOLIDAY.banner(HOLIDAY.code);
     el.hidden = false;
   });
 }
 
 document.querySelectorAll(".buy-link").forEach((el) => {
   el.addEventListener("click", (e) => {
-    const url = checkoutLinks()[el.dataset.product];
+    const url = checkoutLink(el.dataset.product);
     if (!url) return; // Unknown product: leave the link alone rather than sending someone nowhere.
     e.preventDefault();
     window.location.href = url;
