@@ -3,6 +3,27 @@
     <channel>
         <title>MacBreeze</title>
         <item>
+            <title>1.1.4</title>
+            <pubDate>Tue, 22 Dec 2026 15:33:44 +0900</pubDate>
+            <sparkle:version>227</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+  h3 { font-size: 13px; margin: 14px 0 6px; }
+  h3:first-child { margin-top: 0; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  p { margin: 6px 0; }
+</style>
+<h3>Fixed</h3>
+<ul>
+<li>Settings said that fan control needs Pro, and that a finished trial leaves you with monitoring only. Both were wrong. Monitoring, manual fan control, Blast and the Auto-Blast safety net are free for good. The text now says so, and names what Pro adds.</li>
+<li>The empty row above &quot;Paste your license key&quot; in Settings is gone.</li>
+</ul>]]></description>
+            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.4.dmg" length="3980022" type="application/octet-stream" sparkle:edSignature="SwWWCiEDfGsd6TU7cHgKlMKR9JR6nyzdMdgk0dS7JteheWDPLiqvGtMSkJsRVvBMgIjiasqVsXKdZGD9gWZBCA=="/>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Thu, 17 Dec 2026 12:13:11 +0900</pubDate>
             <sparkle:version>224</sparkle:version>
@@ -55,28 +76,6 @@
 <li>MacBreeze no longer waits forever for a fan helper that stopped answering.</li>
 </ul>]]></description>
             <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.2.dmg" length="3975669" type="application/octet-stream" sparkle:edSignature="+dqRA0Wrk/Zmag1h+pGC6czsjgCE3nam9Z3rQiZjIpc/iaKdpYFUjEFo3UJyEQrY+4Wq2rsrU7xI23XGEanTAg=="/>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Tue, 15 Dec 2026 13:10:53 +0900</pubDate>
-            <sparkle:version>220</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font: -apple-system-body, system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
-  h3 { font-size: 13px; margin: 14px 0 6px; }
-  h3:first-child { margin-top: 0; }
-  ul { margin: 6px 0; padding-left: 20px; }
-  li { margin-bottom: 5px; }
-  p { margin: 6px 0; }
-</style>
-<h3>Fixed</h3>
-<ul>
-<li>Editing a profile that is not running the fans no longer changes your fan speed. Save stores the change for the next time you use that profile.</li>
-<li>If the profile or app automation you are editing starts running while you edit it, the fans follow your changes from that moment.</li>
-<li>Pressing Save right after switching a fan between Auto, Manual and Sensor now stores the mode you picked.</li>
-</ul>]]></description>
-            <enclosure url="https://macbreeze.app/downloads/MacBreeze-1.1.1.dmg" length="3942133" type="application/octet-stream" sparkle:edSignature="rcWGiHYE4S9suACvtkuOMdAxDEt8lsSHLudOdiMvmLwAbvw8KbIST6BopcQY7HGAaUz7MRbma/ecJABuuLrbCw=="/>
         </item>
     </channel>
 </rss>
