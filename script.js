@@ -42,7 +42,7 @@ const HOLIDAY = {
   month: 12,
   firstDay: 23,
   lastDay: 25,
-  code: "", // the Stripe promotion code, for example SNOW40
+  code: "SNOW40", // the Stripe promotion code; Stripe ends it on 26 December 2026, 14:59 UTC
   prices: { single: "$9", pack4: "$27" },
   was: { single: "$15", pack4: "$45" },
   banner: (code) => `Holiday sale: 40% off with code ${code}, through December 25, New York time.`,
