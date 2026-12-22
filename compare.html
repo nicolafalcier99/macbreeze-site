@@ -3,8 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MacBreeze vs Other Fan Control Apps</title>
-<meta name="description" content="How MacBreeze compares to Macs Fan Control and TG Pro: automatic per-app fan profiles, a safety net that can't be switched off, and one-time pricing.">
+<title>MacBreeze vs Macs Fan Control vs TG Pro</title>
+<meta name="description" content="A Macs Fan Control and TG Pro alternative that gives each app its own fan speed. Prices, free versions, trials and refunds, side by side.">
+<link rel="canonical" href="https://macbreeze.app/compare.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MacBreeze">
+<meta property="og:title" content="MacBreeze vs Macs Fan Control vs TG Pro">
+<meta property="og:description" content="A Macs Fan Control and TG Pro alternative that gives each app its own fan speed. Prices, free versions, trials and refunds, side by side.">
+<meta property="og:url" content="https://macbreeze.app/compare.html">
+<meta property="og:image" content="https://macbreeze.app/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MacBreeze: You’ll never think about your fans again.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="stylesheet" href="tokens.css">
 <style>
@@ -264,6 +275,20 @@
     .nav-links a:not(.nav-cta) {
       display: none;
     }
+    /* Narrow row labels that stay put while the three apps scroll past them. */
+    .compare-table-wrap { padding-inline: 0; }
+    table.compare-table { min-width: 560px; }
+    .compare-table th,
+    .compare-table td { padding: var(--space-2); }
+    .compare-table td:first-child,
+    .compare-table th:first-child {
+      position: sticky;
+      left: 0;
+      width: 124px;
+      min-width: 0;
+      padding-left: var(--space-3);
+      background: var(--color-bg);
+    }
   }
 </style>
 </head>
@@ -280,7 +305,7 @@
       <a href="pricing.html">Pricing</a>
       <a href="compare.html" aria-current="page" class="is-current">vs Other Apps</a>
       <a href="index.html#faq">FAQ</a>
-      <a href="index.html#" class="nav-cta download-link">Download</a>
+      <a href="https://license.macbreeze.app/download" class="nav-cta download-link">Download</a>
     </nav>
   </div>
 </header>
@@ -289,8 +314,8 @@
   <section class="compare-hero">
     <div class="compare-hero-inner">
       <h1>MacBreeze vs Macs Fan Control vs TG Pro</h1>
-      <p>All three read your Mac's real temperatures and let you control its fans. The difference is what happens automatically, without you opening the app.</p>
-      <p class="compare-hero-note">Feature and pricing details below were checked directly against each app's own site. Prices and features can change on their end. It's worth a quick check before buying if it's been a while.</p>
+      <p>All three read your Mac's real temperatures and let you control its fans. MacBreeze can also change them by app: open DaVinci Resolve and the fans follow its setting, quit it and they change back.</p>
+      <p class="compare-hero-note">Checked on each maker's own site on December 22, 2026. Prices and features change, so look again before you buy.</p>
     </div>
   </section>
 
@@ -299,7 +324,7 @@
       <table class="compare-table">
         <thead>
           <tr>
-            <th scope="col">&nbsp;</th>
+            <th scope="col" aria-label="Feature">&nbsp;</th>
             <th scope="col" class="is-macbreeze">MacBreeze</th>
             <th scope="col">Macs Fan Control</th>
             <th scope="col">TG Pro</th>
@@ -310,7 +335,7 @@
             <td>Price</td>
             <td class="is-macbreeze-col">$15 one-time, or free with limits</td>
             <td>Free, Pro is one-time per Mac</td>
-            <td>One-time, no free version</td>
+            <td>$20 one-time, on sale at $10 when we checked. Up to 3 Macs for personal use</td>
           </tr>
           <tr>
             <td>Subscription</td>
@@ -321,8 +346,8 @@
           <tr>
             <td>Free trial of the paid tier</td>
             <td class="is-macbreeze-col">14 days, no card</td>
-            <td class="compare-dash">×</td>
-            <td class="compare-dash">×</td>
+            <td>None listed for macOS</td>
+            <td>14 days</td>
           </tr>
           <tr>
             <td>Fan profiles switch automatically per app</td>
@@ -339,32 +364,32 @@
           <tr>
             <td>Safety net that can't be switched off, even on free</td>
             <td class="is-macbreeze-col"><span class="compare-check">✓</span></td>
-            <td class="compare-dash">×</td>
-            <td class="compare-dash">×</td>
+            <td>None described on its site</td>
+            <td>macOS can still speed the fans up, unless you turn that off</td>
           </tr>
           <tr>
-            <td>Visual sensor curves (drag a temperature-to-speed graph)</td>
-            <td class="is-macbreeze-col"><span class="compare-check">✓</span> (Pro)</td>
-            <td class="compare-dash">×</td>
-            <td class="compare-dash">×</td>
+            <td>Fan speed that follows temperature</td>
+            <td class="is-macbreeze-col"><span class="compare-check">✓</span> A curve you drag on a graph (Pro)</td>
+            <td>Follows one sensor you pick</td>
+            <td>Rules that raise the speed step by step</td>
           </tr>
           <tr>
-            <td>Native SwiftUI, no Electron</td>
-            <td class="is-macbreeze-col"><span class="compare-check">✓</span></td>
-            <td>×</td>
-            <td>×</td>
+            <td>Macs it works on</td>
+            <td class="is-macbreeze-col">Apple silicon only</td>
+            <td>Intel and Apple silicon</td>
+            <td>Intel and Apple silicon</td>
           </tr>
           <tr>
             <td>Full refund window</td>
             <td class="is-macbreeze-col">14 days, no questions asked</td>
-            <td class="compare-dash">×</td>
-            <td class="compare-dash">×</td>
+            <td>Handled by its reseller, Paddle</td>
+            <td>30 days, when bought from its site</td>
           </tr>
         </tbody>
       </table>
     </div>
     <p class="compare-caveat">
-      Macs Fan Control and TG Pro are both long-running, well-regarded tools. This table covers one thing MacBreeze was built around: fans that follow whatever you're running, on their own. It doesn't mean either app is worse overall. Sources: <a href="https://crystalidea.com/macs-fan-control" target="_blank" rel="noopener">crystalidea.com/macs-fan-control</a>, <a href="https://www.tunabellysoftware.com/tgpro/" target="_blank" rel="noopener">tunabellysoftware.com/tgpro</a>.
+      Macs Fan Control and TG Pro are both long-running, well-regarded tools. This table leans on the one thing MacBreeze was built around: <a href="fan-speed-per-app.html">a fan speed for each app</a>. It doesn't mean either app is worse overall. Sources: <a href="https://crystalidea.com/macs-fan-control" target="_blank" rel="noopener">crystalidea.com/macs-fan-control</a>, <a href="https://www.tunabellysoftware.com/tgpro/" target="_blank" rel="noopener">tunabellysoftware.com/tgpro</a> and its <a href="https://www.tunabellysoftware.com/support/faq/" target="_blank" rel="noopener">FAQ</a>. New to fan control? Start with <a href="control-macbook-fan-speed.html">how to control fan speed on a MacBook</a>.
     </p>
   </section>
 

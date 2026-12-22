@@ -3,8 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How MacBreeze works</title>
+<title>How MacBreeze Works: Fan Helper, Safety and Privacy</title>
 <meta name="description" content="Exactly what MacBreeze reads, what it changes, what its privileged helper can and cannot do, and what leaves your Mac.">
+<link rel="canonical" href="https://macbreeze.app/how-it-works.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MacBreeze">
+<meta property="og:title" content="How MacBreeze Works: Fan Helper, Safety and Privacy">
+<meta property="og:description" content="Exactly what MacBreeze reads, what it changes, what its privileged helper can and cannot do, and what leaves your Mac.">
+<meta property="og:url" content="https://macbreeze.app/how-it-works.html">
+<meta property="og:image" content="https://macbreeze.app/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MacBreeze: You’ll never think about your fans again.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="stylesheet" href="tokens.css">
 <style>
@@ -257,7 +268,7 @@
   <section class="legal">
     <div class="legal-inner">
       <h1>How MacBreeze works</h1>
-      <p class="legal-updated">Last updated: September 10, 2026</p>
+      <p class="legal-updated">Last updated: December 22, 2026</p>
 
       <p class="legal-lead">MacBreeze takes control of your Mac&rsquo;s fans, and to do that it installs a small
       privileged component. You should want to know what that component can do before you let it near your machine.
@@ -271,7 +282,7 @@
         <li>Whether you are on battery or mains, and the charging wattage</li>
       </ul>
       <p>Nothing else. Not your files, your screen, your keystrokes, your network traffic, or which applications you
-      run. One exception, stated plainly: if you create an automation for a particular app, MacBreeze checks whether
+      run. One exception, stated plainly: if you <a href="fan-speed-per-app.html">set a fan speed for a particular app</a>, MacBreeze checks whether
       that one app is running. It learns nothing about the rest.</p>
 
       <h2>What it changes</h2>
@@ -280,14 +291,15 @@
       cannot let it draw more power than Apple permits. It sets a target speed for fans you already have, within the
       range your own hardware reports.</p>
       <p>Set that target as a percentage or an RPM figure, or draw a curve tying speed to temperature. Giving control
-      back to macOS is always one click away.</p>
+      back to macOS is always one click away. If this is new to you, start with
+      <a href="control-macbook-fan-speed.html">how to control fan speed on a MacBook</a>.</p>
 
       <h2>The fan helper</h2>
       <p>Reaching the System Management Controller needs privileges an ordinary application does not get. That is also
       why MacBreeze is not on the Mac App Store: the App Store sandbox forbids precisely this.</p>
       <p>So MacBreeze ships a second, very small program, the fan helper, inside its own app bundle,
       installed through macOS&rsquo;s approval mechanism. It asks you. It cannot install itself quietly.</p>
-      <p>The helper understands six instructions:</p>
+      <p>The helper understands seven instructions:</p>
       <ul>
         <li>Report its version, so MacBreeze can refuse a mismatched helper</li>
         <li>Report the current sensor readings</li>
@@ -295,6 +307,7 @@
         <li>Accept a heartbeat saying MacBreeze is still alive</li>
         <li>Report what this particular Mac supports</li>
         <li>Change the temperature at which the overheat safety net fires</li>
+        <li>Quit, so that macOS starts the newer helper after an update</li>
       </ul>
       <p>None of them runs a command, opens a file, or makes a network connection, because no such instruction exists
       in it. The helper never touches the internet.</p>
@@ -306,8 +319,9 @@
       <p>Setting fan speeds by hand has an obvious failure mode: fans left too slow under load. Three protections
       answer it. Quit MacBreeze and it leaves your fans alone: they go back to macOS.</p>
       <ul>
-        <li><strong>Auto-Blast.</strong> While MacBreeze is open, past a temperature you choose, the helper drives every
-        fan to full speed, overriding whatever you set. That temperature can move between 70&nbsp;&deg;C and 95&nbsp;&deg;C, and
+        <li><strong>Auto-Blast.</strong> While MacBreeze is open, once your Mac has stayed at a temperature you choose for 16
+        seconds, or sooner if it keeps climbing, the helper drives every fan to full speed, overriding whatever you
+        set. That temperature can move between 70&nbsp;&deg;C and 95&nbsp;&deg;C, and
         no further in either direction.</li>
         <li><strong>The hand-back.</strong> If MacBreeze quits or crashes, the helper hands your fans back to macOS within
         a few seconds. If it hangs, a heartbeat catches that within 45 seconds. A crashed app cannot leave your
@@ -360,8 +374,9 @@
       </ul>
 
       <h2>Removing it</h2>
-      <p>Switch fan control off in Settings and the helper is unregistered and deleted. Drag MacBreeze to the Bin like
-      any other app. Your fans return to macOS control immediately, and nothing keeps running afterwards.</p>
+      <p>Quit MacBreeze, and your fans go back to macOS within a few seconds. Drag MacBreeze to the Bin and empty it. The
+      fan helper is inside the app, so its file goes too. Then restart your Mac. The restart ends the helper if it is
+      still running, and without its file it can&rsquo;t start again.</p>
 
       <h2>Free, trial and Pro</h2>
       <p>The download is free and asks for no payment details. Every new install starts a 14-day trial with all Pro

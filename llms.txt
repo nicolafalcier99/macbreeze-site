@@ -1,0 +1,23 @@
+# MacBreeze
+
+> MacBreeze is a Mac app that controls fan speed on Macs with Apple silicon. It can give each app its own fan setting, which starts when the app opens and ends when it quits.
+
+- Website: https://macbreeze.app/
+- Download: https://license.macbreeze.app/download
+- Requirements: Apple silicon (M1 or later) and macOS 14 Sonoma or later. Intel Macs are not supported.
+- Macs without fans (MacBook Air with Apple silicon, MacBook Neo): temperature monitoring only, free.
+- Free version: temperature monitoring, Auto and Manual fan modes, full-speed Blast, Auto-Blast overheat protection, 2 fan profiles, 1 app automation.
+- Pro: $15 once for one Mac. It adds Sensor mode, where fan speed follows a temperature curve, a custom overheat threshold, and unlimited profiles and app automations.
+- 4-Pack: the same as Pro for up to four Macs, $45 once. There is no subscription. Each Mac starts with a 14-day trial of Pro, no card needed.
+- Refunds: full refund within 14 days, except for a license linked permanently to a Mac for offline use.
+- Support: support@macbreeze.app
+- Other projects on GitHub also use the name MacBreeze. The app described here is the one at macbreeze.app.
+
+## Pages
+
+- [Fan speed per app](https://macbreeze.app/fan-speed-per-app.html): how to give each app its own fan speed
+- [Control fan speed on a MacBook](https://macbreeze.app/control-macbook-fan-speed.html): Apple's own settings, and the apps that set fan speed
+- [Comparison](https://macbreeze.app/compare.html): MacBreeze, Macs Fan Control and TG Pro
+- [Pricing](https://macbreeze.app/pricing.html): what is free and what Pro adds
+- [How it works](https://macbreeze.app/how-it-works.html): what the app reads and changes, and its safety protections
+- [Privacy](https://macbreeze.app/privacy.html): what data is collected and why

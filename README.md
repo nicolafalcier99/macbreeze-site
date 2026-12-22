@@ -1,28 +1,31 @@
-# MacBreeze — marketing site
+# MacBreeze
 
-Static landing page for [MacBreeze](https://github.com/nicolafalcier99/MacBreeze), a fan control app for MacBook. Hosted on GitHub Pages — no build step, just plain HTML/CSS/JS.
+MacBreeze is a fan control app for Macs with Apple silicon. It shows your Mac's temperatures, sets the fans by hand or along a temperature curve, and can give each app its own fan setting that starts when the app opens and ends when it quits.
 
-## Structure
+[Website](https://macbreeze.app/) | [Download](https://license.macbreeze.app/download) | [Release notes](https://github.com/nicolafalcier99/macbreeze-site/releases)
 
-- `index.html` — the whole page (hero, features, pricing, FAQ)
-- `style.css` — dark theme matching the app itself
-- `script.js` — footer year, FAQ accordion (native `<details>`), placeholder buy/download handlers
+![The MacBreeze window, with temperatures and both fans](images/tour-overview.png)
 
-## What's still a placeholder
+## What it needs
 
-- **Buy buttons** (`.buy-link`) — not wired to a real checkout yet. Once a payment provider (Paddle or Lemon Squeezy) is set up, replace the click handler in `script.js` with the real checkout call/link. See the `TODO(payment-provider)` comment there.
-- **Download button** (`.download-link`) — needs a link to an actual signed, notarized release build once one exists.
-- **Screenshots** — the hero mockup is hand-drawn CSS/SVG, not a real screenshot. Swap in real app screenshots once available (drop images in an `images/` folder and reference them from `index.html`).
-- **Support email** — footer links to a placeholder `mailto:`.
+- A Mac with Apple silicon (M1 or later) and macOS 14 Sonoma or later
+- A fan. The MacBook Air with Apple silicon and the MacBook Neo have none, so MacBreeze shows their temperatures, for free
 
-## Local preview
+## Price
 
-```
-python3 -m http.server 8000
-```
+The free version has temperature monitoring, Auto and Manual fan modes, Blast for full speed, overheat protection, two fan profiles and one app automation. Pro adds temperature curves and removes the limits: $15 once for one Mac, or $45 once for up to four. Each Mac starts with 14 days of Pro.
 
-Then open `http://localhost:8000`.
+## Guides
 
-## Deploying changes
+- [Set a different fan speed for each app](https://macbreeze.app/fan-speed-per-app.html)
+- [How to control fan speed on a MacBook](https://macbreeze.app/control-macbook-fan-speed.html)
+- [MacBreeze, Macs Fan Control and TG Pro compared](https://macbreeze.app/compare.html)
+- [How MacBreeze works, and what its fan helper can do](https://macbreeze.app/how-it-works.html)
 
-Push to `main` — GitHub Pages serves directly from the repo root.
+## This repository
+
+It holds the macbreeze.app website and the app's releases. The app's source code isn't here.
+
+The site is plain HTML, CSS and JavaScript with no build step. To look at it on your own Mac, run `python3 -m http.server 8000` and open `http://localhost:8000`. GitHub Pages publishes the `main` branch.
+
+Questions: support@macbreeze.app

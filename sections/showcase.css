@@ -31,6 +31,19 @@
   color: var(--color-text-tertiary);
   line-height: 1.5;
 }
+.showcase-more {
+  margin: var(--space-3) 0 0;
+}
+.showcase-more a {
+  color: var(--color-accent);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  text-decoration: none;
+}
+.showcase-more a:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}
 
 .showcase-screenshot {
   display: block;

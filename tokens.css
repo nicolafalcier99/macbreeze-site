@@ -71,6 +71,7 @@
 }
 
 body {
+  margin: 0; /* Only index.html loaded a reset, so the other pages' nav and footer sat 8px in. */
   background: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-sans);
@@ -90,6 +91,8 @@ body {
   cursor: pointer;
   border: 1px solid transparent;
 }
+a { color: var(--color-accent); }
+
 .btn-primary { background: var(--color-accent-fill); color: var(--color-accent-contrast); }
 .btn-primary:hover { background: var(--color-accent-fill-hover); }
 .btn-ghost { background: transparent; color: var(--color-text); border-color: var(--color-border); }
@@ -102,4 +105,22 @@ body {
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
   padding: var(--space-4);
+}
+
+/* The logo mark is drawn in fixed white in each page's own CSS, which vanishes on a light
+   background. "html" outranks those rules, whichever order the stylesheets load in. */
+@media (prefers-color-scheme: light) {
+  html .nav-brand-mark,
+  html .footer-brand-mark {
+    background-color: var(--color-text);
+  }
+}
+
+/* Under about 380px the automation diagram's one-line rows pushed the homepage wider than the
+   screen. Tighter padding keeps them on one line down to 360px; narrower still, names wrap. */
+@media (max-width: 400px) {
+  html .showcase-inner > * { min-width: 0; }
+  html .showcase-diagram { padding: var(--space-3); }
+  html .diagram-rule { padding-inline: var(--space-2); }
+  html .diagram-rule-app { white-space: normal; }
 }

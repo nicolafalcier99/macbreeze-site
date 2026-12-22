@@ -3,8 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MacBreeze</title>
-<meta name="description" content="MacBreeze is a fan control app for MacBook that manages your fans automatically — per-app profiles, safe overheat protection, and full manual control when you want it.">
+<title>MacBook Fan Control App for Apple Silicon | MacBreeze</title>
+<meta name="description" content="Give each app its own fan speed. MacBreeze runs your MacBook’s fans fast for a video export and quiet on a call, and switches by itself. Free to download.">
+<link rel="canonical" href="https://macbreeze.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MacBreeze">
+<meta property="og:title" content="MacBook Fan Control App for Apple Silicon | MacBreeze">
+<meta property="og:description" content="Give each app its own fan speed. MacBreeze runs your MacBook’s fans fast for a video export and quiet on a call, and switches by itself. Free to download.">
+<meta property="og:url" content="https://macbreeze.app/">
+<meta property="og:image" content="https://macbreeze.app/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MacBreeze: You’ll never think about your fans again.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <!-- Matches the page background so the browser chrome does not sit in a different colour to
      the page on iOS/Android. Two, because the site follows the system theme. -->
@@ -22,6 +33,69 @@
 <link rel="stylesheet" href="sections/compare.css">
 <link rel="stylesheet" href="sections/faq.css">
 <link rel="stylesheet" href="sections/footer.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://macbreeze.app/#organization",
+   "name": "MacBreeze",
+   "url": "https://macbreeze.app/",
+   "logo": "https://macbreeze.app/images/favicon.png",
+   "sameAs": [
+    "https://www.instagram.com/macbreeze_app/",
+    "https://github.com/nicolafalcier99/macbreeze-site"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://macbreeze.app/#website",
+   "name": "MacBreeze",
+   "url": "https://macbreeze.app/",
+   "publisher": {
+    "@id": "https://macbreeze.app/#organization"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://macbreeze.app/#app",
+   "name": "MacBreeze",
+   "url": "https://macbreeze.app/",
+   "description": "Give each app its own fan speed. MacBreeze runs your MacBook’s fans fast for a video export and quiet on a call, and switches by itself. Free to download.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "macOS 14 or later",
+   "processorRequirements": "Apple silicon (M1 or later)",
+   "downloadUrl": "https://license.macbreeze.app/download",
+   "image": "https://macbreeze.app/images/og-image.png",
+   "screenshot": "https://macbreeze.app/images/tour-overview.png",
+   "publisher": {
+    "@id": "https://macbreeze.app/#organization"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Free",
+     "price": "0",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "Pro, one Mac",
+     "price": "15",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "4-Pack, up to four Macs",
+     "price": "45",
+     "priceCurrency": "USD"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -37,7 +111,7 @@
       <a href="#features">Features</a>
       <a href="pricing.html">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a href="#" class="nav-cta download-link">Download</a>
+      <a href="https://license.macbreeze.app/download" class="nav-cta download-link">Download</a>
     </nav>
   </div>
 </header>
@@ -52,7 +126,7 @@
       automatically — quiet on a call, full speed the moment it’s needed.
     </p>
     <div class="hero-ctas">
-      <a href="#" class="btn btn-primary download-link">Download Free</a>
+      <a href="https://license.macbreeze.app/download" class="btn btn-primary download-link">Download Free</a>
       <a href="#features" class="btn btn-ghost">See how it works</a>
     </div>
     <p class="hero-note">
@@ -196,6 +270,7 @@
       <p class="showcase-lead">Pick a fan profile for any app — Premiere Pro, DaVinci Resolve, Photoshop, or whatever else tends to run hot. Choose whether it holds for as long as the app is running, or only while you’re actually working in it. MacBreeze switches the moment the app opens, switches back the moment you quit, and picks up apps that were already open when it started.</p>
       <p class="showcase-lead">While an automation is driving your fans, the manual controls lock rather than accept a change the automation would overwrite a second later. Blast is the one exception — with a hot Mac in front of you, it still overrides everything.</p>
       <p class="showcase-note">Free includes 1 active app automation. Pro unlocks unlimited automations, and lets you drag them into priority order — when two apps are open at once, the rule nearest the top wins.</p>
+      <p class="showcase-more"><a href="fan-speed-per-app.html">Set a fan speed for each app →</a></p>
     </div>
     <div class="showcase-diagram reveal d2">
       <p class="diagram-caption">Your rules, in priority order</p>
@@ -527,7 +602,8 @@
         </h3>
         <div class="faq-content-wrap" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
           <div class="faq-content-inner">
-            <p>Yes. A safety cap is built in and always on while MacBreeze is open: the target temperature tops out at 95°C, and if your Mac reaches it, Auto-Blast runs the fans at full speed until it cools to 85°C. Quit MacBreeze and macOS controls your fans again. That safeguard is included for every user.</p>
+            <p>Yes. A safety cap is built in and always on while MacBreeze is open: the target temperature tops out at 95°C. If your Mac stays that hot for 16 seconds, or sooner if it keeps climbing, Auto-Blast runs the fans at full speed until it cools to 85°C. Quit MacBreeze and macOS controls your fans again. That safeguard is included for every user.</p>
+            <p>More on this in <a href="control-macbook-fan-speed.html">how to control fan speed on a MacBook</a>.</p>
           </div>
         </div>
       </div>

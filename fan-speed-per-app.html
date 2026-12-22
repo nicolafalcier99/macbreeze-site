@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set a Different Fan Speed for Each Mac App | MacBreeze</title>
+<meta name="description" content="Fast fans for DaVinci Resolve, quiet ones for calls. How to set a fan speed for each app on a Mac with Apple silicon. The first app is free.">
+<link rel="canonical" href="https://macbreeze.app/fan-speed-per-app.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MacBreeze">
+<meta property="og:title" content="Set a Different Fan Speed for Each Mac App">
+<meta property="og:description" content="Fast fans for DaVinci Resolve, quiet ones for calls. How to set a fan speed for each app on a Mac with Apple silicon. The first app is free.">
+<meta property="og:url" content="https://macbreeze.app/fan-speed-per-app.html">
+<meta property="og:image" content="https://macbreeze.app/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MacBreeze: You’ll never think about your fans again.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Set a Different Fan Speed for Each Mac App",
+ "description": "Fast fans for DaVinci Resolve, quiet ones for calls. How to set a fan speed for each app on a Mac with Apple silicon. The first app is free.",
+ "datePublished": "2026-12-22",
+ "dateModified": "2026-12-22",
+ "image": "https://macbreeze.app/images/og-image.png",
+ "mainEntityOfPage": "https://macbreeze.app/fan-speed-per-app.html",
+ "author": {
+  "@type": "Organization",
+  "name": "MacBreeze",
+  "url": "https://macbreeze.app/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "MacBreeze",
+  "url": "https://macbreeze.app/"
+ }
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html#hero" class="nav-brand">
+      <span class="nav-brand-mark" aria-hidden="true"></span>
+      MacBreeze
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#features">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="compare.html">vs Other Apps</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="https://license.macbreeze.app/download" class="nav-cta download-link">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+  <section class="legal">
+    <div class="legal-inner">
+      <h1>Set a different fan speed for each app on your Mac</h1>
+      <p class="legal-updated">Last updated: December 22, 2026</p>
+
+      <p class="legal-lead">macOS sets fan speed from temperature, and none of its settings apply to a single app. MacBreeze adds that. You pick an app and a fan setting, the fans change when the app opens, and they change back when it quits.</p>
+
+      <div class="guide-get">
+        <a href="https://license.macbreeze.app/download" class="btn btn-primary download-link">Download Free</a>
+        <span>macOS 14 Sonoma or later, Apple silicon</span>
+      </div>
+
+      <figure class="guide-picture">
+        <img src="images/tour-automations.png" alt="The App Automations page in MacBreeze with two apps, DaVinci Resolve and Affinity, each set to a fan curve while running" width="1680" height="1250">
+        <figcaption>DaVinci Resolve and Affinity each run the fans on a curve for as long as they are open.</figcaption>
+      </figure>
+
+      <h2>Set a fan speed for one app</h2>
+      <ol>
+        <li>Open MacBreeze. The first time, macOS asks you to allow its fan helper, because ordinary apps aren’t permitted to change fan speed. <a href="how-it-works.html">What the helper can and can’t do</a></li>
+        <li>On Overview, set the fans the way you want them for that app: Auto, a Manual speed, or Sensor, which follows temperature and is part of Pro.</li>
+        <li>Open App Automations, click the + button and pick the app. MacBreeze saves the fan setting from Overview for it.</li>
+        <li>Choose <strong>While running</strong> to keep that setting until you quit the app, even when it’s in the background. That suits exports and renders. Choose <strong>While frontmost</strong> to use it only while you’re working in the app.</li>
+      </ol>
+      <p>You don’t need to open MacBreeze’s window again. An app that was already open when MacBreeze starts gets its setting too.</p>
+
+      <h2>Settings to start with</h2>
+      <p>For a long export in DaVinci Resolve, Premiere Pro or Final Cut Pro, set Manual to about 60% and choose While running. The fans are already up when the work starts and stay up while you answer email. Adjust the number by ear.</p>
+      <p>For calls and voice recording, try Auto or a low Manual speed. macOS turns the fans on when the Mac needs cooling, so Auto is often the quietest choice.</p>
+      <p>Faster fans are louder and use a little more battery, so save the high speeds for work that runs for minutes.</p>
+
+      <h2>When two of your apps are open</h2>
+      <p>With Pro you can add as many apps as you like, but only one app’s setting runs the fans at a time. Under “When two apps match”, choose whether the app in front wins or the one nearest the top of your list, which you drag into order. One automation can also cover several apps.</p>
+      <p>MacBreeze shows which app is driving the fans. Until it’s done, the manual controls are locked, except Blast, which runs every fan at full speed until you turn it off.</p>
+
+      <h2>What it costs</h2>
+      <p>The free version covers one app and two saved fan profiles, for as long as you like. Pro is $15, paid once for one Mac. It removes both limits and adds Sensor, where the fans follow a temperature curve you can draw. Each Mac starts with 14 days of Pro, no card needed. <a href="pricing.html">All plans</a></p>
+
+      <h2>Limits</h2>
+      <ul>
+        <li>The MacBook Air with Apple silicon and the MacBook Neo have no fans. On those, MacBreeze shows the temperatures, for free.</li>
+        <li>Intel Macs aren’t supported.</li>
+        <li>An app’s setting can’t hold the fans down in real heat. If the temperature stays at 95°C for 16 seconds, every fan goes to full speed.</li>
+        <li>The settings only work while MacBreeze is open. Quit it and macOS controls the fans again.</li>
+      </ul>
+
+      <h2>Other fan apps for Mac</h2>
+      <p>Macs Fan Control has presets you switch by hand, and TG Pro has rules based on temperature. We compared <a href="compare.html">MacBreeze with both</a>. If you only want one speed for everything, <a href="control-macbook-fan-speed.html">how to control fan speed on a MacBook</a> covers that.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="index.html#hero" class="footer-brand" aria-label="MacBreeze home">
+      <span class="footer-brand-mark" aria-hidden="true"></span>
+      MacBreeze
+    </a>
+    <p class="footer-copyright">&copy; <span id="year"></span> MacBreeze. Built for MacBook.</p>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="how-it-works.html">How it works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="compare.html">vs Other Apps</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:support@macbreeze.app">Support</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
