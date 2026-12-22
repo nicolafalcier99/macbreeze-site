@@ -118,7 +118,10 @@
   background: color-mix(in srgb, var(--color-accent) 12%, transparent);
 }
 .diagram-rule.is-active .diagram-rule-state {
-  color: var(--color-accent);
+  color: var(--color-accent-hover);
+}
+.diagram-rule.is-active .diagram-rule-trigger {
+  color: var(--color-text-secondary);
 }
 
 /* The drag affordance, because priority order is something you set by dragging — a list that

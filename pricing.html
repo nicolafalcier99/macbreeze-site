@@ -370,9 +370,10 @@
 </header>
 
 <main>
+  <p class="holiday-banner" hidden></p>
   <section class="pricing-hero">
     <div class="pricing-hero-inner">
-      <h1>Simple pricing. Own it once.</h1>
+      <h1>Pay once and keep it.</h1>
       <p>Monitoring and fan control are free, with no subscription. Pro removes the limits on fan profiles and per-app automations, and adds sensor curves you drag on a graph.</p>
     </div>
   </section>
@@ -385,19 +386,19 @@
     </div>
     <div class="plan-card is-featured">
       <h2>Pro</h2>
-      <p class="plan-price">$15</p>
+      <p class="plan-price"><span class="plan-price-original" data-was="single" hidden></span><span data-price="single">$15</span></p>
       <p class="plan-tagline">One Mac, forever.</p>
     </div>
     <div class="plan-card">
       <h2>4-Pack</h2>
-      <p class="plan-price"><span class="plan-price-original">$60</span>$45</p>
+      <p class="plan-price"><span class="plan-price-original" data-list="pack4">$60</span><span class="plan-price-original" data-was="pack4" hidden></span><span data-price="pack4">$45</span></p>
       <p class="plan-tagline">Up to 4 Macs, four for the price of three.</p>
     </div>
   </div>
 
   <section class="compare" aria-labelledby="compare-heading">
     <h2 id="compare-heading" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Feature comparison by plan</h2>
-    <div class="compare-table-wrap">
+    <div class="compare-table-wrap" tabindex="0" role="region" aria-label="Comparison table by plan, scrolls sideways">
       <table class="compare-table">
         <thead>
           <tr>

@@ -29,8 +29,13 @@
   text-align: left;
 }
 
+.pricing-free-note {
+  margin: var(--space-5) 0 0;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-body);
+}
 .pricing-more {
-  margin: var(--space-4) 0 0;
+  margin: var(--space-2) 0 0;
   text-align: center;
 }
 .pricing-more a {

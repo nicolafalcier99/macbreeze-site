@@ -6,26 +6,26 @@
     <div class="faq-list reveal">
       <div class="faq-item" data-state="closed">
         <h3 class="faq-trigger-wrap">
-          <button type="button" class="faq-trigger" aria-expanded="false">
+          <button type="button" class="faq-trigger" aria-expanded="false" id="faq-trigger-1" aria-controls="faq-panel-1">
             <span>Does MacBreeze need admin access?</span>
             <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></span>
           </button>
         </h3>
-        <div class="faq-content-wrap">
+        <div class="faq-content-wrap" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
           <div class="faq-content-inner">
-            <p>Controlling fan speed needs a small privileged helper — macOS's standard way of allowing safe, limited hardware access. MacBreeze installs it with one click and one password prompt, the same dialog you'd see installing any Mac utility. Monitoring alone needs no special access at all.</p>
+            <p>Controlling fan speed needs a small privileged helper, macOS’s standard way of allowing safe, limited hardware access. MacBreeze installs it with one click and one password prompt, the same dialog you’d see installing any Mac utility. Monitoring alone needs no special access at all.</p>
           </div>
         </div>
       </div>
 
       <div class="faq-item" data-state="closed">
         <h3 class="faq-trigger-wrap">
-          <button type="button" class="faq-trigger" aria-expanded="false">
+          <button type="button" class="faq-trigger" aria-expanded="false" id="faq-trigger-2" aria-controls="faq-panel-2">
             <span>Is it safe to let an app control my fans?</span>
             <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></span>
           </button>
         </h3>
-        <div class="faq-content-wrap">
+        <div class="faq-content-wrap" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
           <div class="faq-content-inner">
             <p>Yes. A safety cap is built in and always on while MacBreeze is open: the target temperature tops out at 95°C. If your Mac stays that hot for 16 seconds, or sooner if it keeps climbing, Auto-Blast runs the fans at full speed until it cools to 85°C. Quit MacBreeze and macOS controls your fans again. That safeguard is included for every user.</p>
             <p>More on this in <a href="control-macbook-fan-speed.html">how to control fan speed on a MacBook</a>.</p>
@@ -35,12 +35,12 @@
 
       <div class="faq-item" data-state="closed">
         <h3 class="faq-trigger-wrap">
-          <button type="button" class="faq-trigger" aria-expanded="false">
+          <button type="button" class="faq-trigger" aria-expanded="false" id="faq-trigger-3" aria-controls="faq-panel-3">
             <span>What happens after my trial ends?</span>
             <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></span>
           </button>
         </h3>
-        <div class="faq-content-wrap">
+        <div class="faq-content-wrap" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
           <div class="faq-content-inner">
             <p>MacBreeze drops to the Free tier. Full monitoring, manual fan control, and Auto-Blast keep working. You keep 2 profile slots and 1 active automation; anything beyond that is locked, not deleted, and unlocks instantly the moment you buy Pro.</p>
           </div>
@@ -49,45 +49,44 @@
 
       <div class="faq-item" data-state="closed">
         <h3 class="faq-trigger-wrap">
-          <button type="button" class="faq-trigger" aria-expanded="false">
+          <button type="button" class="faq-trigger" aria-expanded="false" id="faq-trigger-4" aria-controls="faq-panel-4">
             <span>Can I move my license to a new Mac?</span>
             <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></span>
           </button>
         </h3>
-        <div class="faq-content-wrap">
+        <div class="faq-content-wrap" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
           <div class="faq-content-inner">
-            <p>Your license works on one Mac at a time, and moving it is free — just sign in on the new machine, as often as you like, as long as it can check in online. You can also link a license permanently to one Mac for full offline use, but that's irreversible: that Mac keeps its slot forever, so if it's sold or replaced the slot goes with it, and a linked license can no longer be refunded. On a 4-Pack each Mac is linked separately, and if you link all four the license is frozen — no Mac can be added, removed or swapped after that.</p>
+            <p>Your license works on one Mac at a time, and moving it is free: just sign in on the new machine, as often as you like, as long as it can check in online. You can also link a license permanently to one Mac for full offline use, but that’s irreversible: that Mac keeps its slot forever, so if it’s sold or replaced the slot goes with it, and a linked license can no longer be refunded. On a 4-Pack each Mac is linked separately, and if you link all four the license is frozen: no Mac can be added, removed or swapped after that.</p>
           </div>
         </div>
       </div>
 
-
       <div class="faq-item" data-state="closed">
         <h3 class="faq-trigger-wrap">
-          <button type="button" class="faq-trigger" aria-expanded="false">
+          <button type="button" class="faq-trigger" aria-expanded="false" id="faq-trigger-5" aria-controls="faq-panel-5">
             <span>Can I get a refund?</span>
             <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></span>
           </button>
         </h3>
-        <div class="faq-content-wrap">
+        <div class="faq-content-wrap" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5">
           <div class="faq-content-inner">
-            <p>Yes. Email us within 14 days of buying and we'll refund you in full, no questions asked. There's also a 14-day free trial before you pay anything, so you can check MacBreeze works on your Mac first.</p>
-            <p>One exception: if you permanently link a Mac for offline use, that licence is no longer refundable. Linking is irreversible and leaves MacBreeze unlocked on that machine forever, with nothing left for us to take back. On a 4-Pack this applies to the whole licence — linking any one of the four ends the refund for all of them.</p>
-            <p>You never have to link a Mac. It's optional, MacBreeze works normally without it, and the app explains the consequences and asks you to confirm before anything happens.</p>
+            <p>Yes. Email us within 14 days of buying and we’ll refund you in full, no questions asked. There’s also a 14-day free trial before you pay anything, so you can check MacBreeze works on your Mac first.</p>
+            <p>One exception: if you permanently link a Mac for offline use, that licence is no longer refundable. Linking is irreversible and leaves MacBreeze unlocked on that machine forever, with nothing left for us to take back. On a 4-Pack this applies to the whole licence: linking any one of the four ends the refund for all of them.</p>
+            <p>You never have to link a Mac. It’s optional, MacBreeze works normally without it, and the app explains the consequences and asks you to confirm before anything happens.</p>
           </div>
         </div>
       </div>
 
       <div class="faq-item" data-state="closed">
         <h3 class="faq-trigger-wrap">
-          <button type="button" class="faq-trigger" aria-expanded="false">
+          <button type="button" class="faq-trigger" aria-expanded="false" id="faq-trigger-6" aria-controls="faq-panel-6">
             <span>Does this work on MacBook Air or the fanless MacBook Neo?</span>
             <span class="faq-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></span>
           </button>
         </h3>
-        <div class="faq-content-wrap">
+        <div class="faq-content-wrap" id="faq-panel-6" role="region" aria-labelledby="faq-trigger-6">
           <div class="faq-content-inner">
-            <p>Yes. MacBreeze detects fanless Macs automatically and switches to a monitoring-only view. Since there are no fans to control, it's fully free on those machines.</p>
+            <p>Yes. MacBreeze detects fanless Macs automatically and switches to a monitoring-only view. Since there are no fans to control, it’s fully free on those machines.</p>
           </div>
         </div>
       </div>

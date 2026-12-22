@@ -78,7 +78,7 @@
    already done in tokens.css is untouched. Values are Apple's own dark system colours, which
    clear 4.5:1 on #000; the light-mode block below re-darkens them for #fafafa. */
 .hero {
-  --heat-cool: #5ac8fa;
+  --heat-cool: #409cff; /* the app's Normal blue */
   --heat-warm: #ff9f0a;
   --heat-hot: #ff453a;
   --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
@@ -93,7 +93,7 @@
 }
 @media (prefers-color-scheme: light) {
   .hero {
-    --heat-cool: #0071a4;
+    --heat-cool: #0068cc;
     --heat-warm: #a75b00;
     --heat-hot: #c02a21;
   }

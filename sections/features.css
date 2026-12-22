@@ -29,7 +29,6 @@
   display: flex;
   flex-direction: column;
   grid-column: span 2;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 /* The lead. Two-thirds of the row and its own type scale, because it is both the strongest
@@ -54,34 +53,12 @@
   align-items: center;
   gap: var(--space-4);
 }
-.features-card-strip .features-icon {
-  margin: 0;
-  flex-shrink: 0;
-}
 .features-card-strip h3 {
   margin-bottom: var(--space-1);
 }
 .features-strip-text {
   min-width: 0;
 }
-.features-card:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-hover);
-}
-
-.features-icon {
-  display: block;
-  width: 28px;
-  height: 28px;
-  margin-bottom: var(--space-3);
-  color: var(--color-accent);
-}
-.features-icon svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
 .features-card h3 {
   display: flex;
   align-items: center;
@@ -106,7 +83,7 @@
   padding: 2px var(--space-2);
   border-radius: var(--radius-pill);
   border: 1px solid var(--color-border);
-  color: var(--color-text-tertiary);
+  color: var(--color-text-secondary);
   font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -127,6 +104,148 @@
   line-height: 1.6;
 }
 
+/* Each box shows a small piece of the real thing above its words. Same height, so the words line up. */
+.features-visual {
+  display: flex;
+  align-items: center;
+  height: 76px;
+  margin-bottom: var(--space-3);
+}
+.features-apps {
+  gap: var(--space-2);
+}
+.features-apps img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}
+.features-readings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-1) var(--space-4);
+  width: 100%;
+  margin: 0 0 var(--space-3);
+}
+.features-readings div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.features-readings dt {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-small);
+}
+.features-readings dd {
+  margin: 0;
+  color: var(--color-text);
+  font: 600 var(--font-size-body) ui-monospace, "SF Mono", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.features-curve,
+.features-trace {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.features-curve line,
+.features-trace line {
+  stroke: var(--color-border);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.features-curve polyline {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.features-curve circle {
+  fill: var(--color-accent);
+}
+/* The app's own temperature line (TemperatureTrend): one vertical gradient over a fixed 30-100°C
+   scale, so a height is always the same colour, with a faint wash of it under the line. */
+.features-trace {
+  --trace-cool: #409cff;
+  --trace-warm: #fbbf24;
+  --trace-hot: #f87171;
+}
+@media (prefers-color-scheme: light) {
+  .features-trace {
+    --trace-cool: #0068cc;
+    --trace-warm: #d46f05;
+    --trace-hot: #e5342b;
+  }
+}
+.features-heat-cool { stop-color: var(--trace-cool); }
+.features-heat-warm { stop-color: var(--trace-warm); }
+.features-heat-hot { stop-color: var(--trace-hot); }
+.features-trace .features-trace-limit {
+  stroke: var(--trace-hot);
+  stroke-dasharray: 5 5;
+}
+.features-trace polyline {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.features-trace .features-trace-temp {
+  stroke: url(#features-trace-heat);
+}
+.features-trace-wash {
+  fill: url(#features-trace-heat);
+  opacity: 0.14;
+}
+.features-trace-fans {
+  stroke: var(--color-text-secondary);
+  stroke-dasharray: 2 6;
+}
+.features-chips {
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+.features-chips li {
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+}
+.features-chips li.is-on {
+  border-color: var(--color-accent);
+}
+/* The lead sets its picture beside its words. */
+.features-card-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-5);
+}
+.features-card-lead .features-visual {
+  height: 150px;
+  margin: 0;
+}
+.features-trace-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+}
+.features-trace-box {
+  min-width: 0;
+}
+
 /* Responsive — extends the site's existing 900 / 760 / 600 breakpoints */
 @media (max-width: 900px) {
   /* Four columns, so the bento survives: the lead still takes a full row, the rest pair up.
@@ -141,6 +260,15 @@
   }
   .features-card-lead h3 {
     font-size: var(--font-size-h3);
+  }
+}
+@media (max-width: 760px) {
+  .features-card-lead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+  .features-card-lead .features-visual {
+    height: 110px;
   }
 }
 @media (max-width: 600px) {
@@ -159,10 +287,5 @@
   }
   .features-card-lead p {
     font-size: var(--font-size-small);
-  }
-  /* Sideways at this width would leave the text a ribbon beside the icon. */
-  .features-card-strip {
-    flex-direction: column;
-    align-items: flex-start;
   }
 }

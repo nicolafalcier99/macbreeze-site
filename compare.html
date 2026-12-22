@@ -183,6 +183,9 @@
   .compare-table .compare-dash {
     color: var(--color-text-tertiary);
   }
+  .compare-table td.is-macbreeze-col .compare-dash {
+    color: var(--color-text-secondary);
+  }
   .compare-table td.is-macbreeze-col {
     background: color-mix(in srgb, var(--color-accent) 6%, transparent);
   }
@@ -322,11 +325,11 @@
   </section>
 
   <section class="compare">
-    <div class="compare-table-wrap">
+    <div class="compare-table-wrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
       <table class="compare-table">
         <thead>
           <tr>
-            <th scope="col" aria-label="Feature">&nbsp;</th>
+            <th scope="col"><span class="holiday-sr-only">Feature</span></th>
             <th scope="col" class="is-macbreeze">MacBreeze</th>
             <th scope="col">Macs Fan Control</th>
             <th scope="col">TG Pro</th>

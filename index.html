@@ -30,7 +30,6 @@
 <link rel="stylesheet" href="sections/fan-demo.css">
 <link rel="stylesheet" href="sections/tour.css">
 <link rel="stylesheet" href="sections/pricing.css">
-<link rel="stylesheet" href="sections/compare.css">
 <link rel="stylesheet" href="sections/faq.css">
 <link rel="stylesheet" href="sections/footer.css">
 <script type="application/ld+json">
@@ -117,13 +116,14 @@
 </header>
 
 <main>
+  <p class="holiday-banner" hidden></p>
 
 <section id="hero" class="hero">
   <div class="hero-inner">
     <h1 class="hero-headline">You’ll never think about your <span class="hero-accent">fans</span> again.</h1>
     <p class="hero-subhead">
       MacBreeze watches your CPU, GPU, and battery, then manages your fans
-      automatically — quiet on a call, full speed the moment it’s needed.
+      automatically: quiet on a call, full speed the moment it’s needed.
     </p>
     <div class="hero-ctas">
       <a href="https://license.macbreeze.app/download" class="btn btn-primary download-link">Download Free</a>
@@ -192,68 +192,77 @@
     <h2 class="features-heading">Everything your fans need. Nothing you have to manage.</h2>
 
     <div class="features-grid">
-      <div class="card features-card features-card-lead reveal d1">
-        <div class="features-icon">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <path fill-rule="evenodd" clip-rule="evenodd" fill="currentColor" d="M12.963 2.286a.75.75 0 0 0-1.071-.136 9.742 9.742 0 0 0-3.539 6.176 7.547 7.547 0 0 1-1.705-1.715.75.75 0 0 0-1.152-.082A9 9 0 1 0 15.68 4.534a7.46 7.46 0 0 1-2.717-2.248ZM15.75 14.25a3.75 3.75 0 1 1-7.313-1.172c.628.465 1.35.81 2.133 1a5.99 5.99 0 0 1 1.925-3.546 3.75 3.75 0 0 1 3.255 3.718Z"/>
-          </svg>
+      <div class="card features-card features-card-lead reveal">
+        <div>
+          <h3>Auto-Blast safety net <span class="features-free-tag">Free, always</span></h3>
+          <p>If things get too hot, MacBreeze locks your fans at full speed, then eases back once it’s safe. It runs whenever MacBreeze is open, and it can’t be switched off. Quit the app and macOS controls your fans again.</p>
         </div>
-        <h3>Auto-Blast safety net <span class="features-free-tag">Free, always</span></h3>
-        <p>If things get too hot, MacBreeze locks your fans at full speed automatically, then eases back down once it’s genuinely safe again. It runs whenever MacBreeze is open, it can’t be switched off, and it overrides everything else you’ve set. Quit the app and macOS controls your fans again.</p>
+        <div class="features-trace-box" aria-hidden="true">
+          <div class="features-visual">
+            <svg class="features-trace" viewBox="0 0 300 120" preserveAspectRatio="none" focusable="false">
+              <defs>
+                <linearGradient id="features-trace-heat" gradientUnits="userSpaceOnUse" x1="0" y1="120.0" x2="0" y2="0.0">
+                  <stop offset="0.357" class="features-heat-cool"></stop>
+                  <stop offset="0.500" class="features-heat-warm"></stop>
+                  <stop offset="0.643" class="features-heat-warm"></stop>
+                  <stop offset="0.786" class="features-heat-hot"></stop>
+                </linearGradient>
+              </defs>
+              <line x1="0" y1="119" x2="300" y2="119"></line>
+              <polygon class="features-trace-wash" points="0,96.0 40,89.1 76,65.1 112,27.4 132,6.9 160,27.4 196,46.3 240,72.0 300,85.7 300,120 0,120"></polygon>
+              <line class="features-trace-limit" x1="0" y1="8.6" x2="300" y2="8.6"></line>
+              <polyline class="features-trace-fans" points="0,104 96,100 128,96 136,14 166,14 232,84 300,96"></polyline>
+              <polyline class="features-trace-temp" points="0,96.0 40,89.1 76,65.1 112,27.4 132,6.9 160,27.4 196,46.3 240,72.0 300,85.7"></polyline>
+            </svg>
+          </div>
+          <p class="features-trace-legend"><span>Solid: temperature</span><span>Dotted: fans</span><span>Dashed: Auto-Blast limit</span></p>
+        </div>
       </div>
 
-      <div class="card features-card reveal d2">
-        <div class="features-icon">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <rect x="2" y="8" width="20" height="8" rx="4" stroke="currentColor" stroke-width="1.6"/>
-            <circle cx="16" cy="12" r="3" fill="currentColor"/>
-          </svg>
-        </div>
+      <div class="card features-card reveal">
+        <div class="features-visual features-apps" aria-hidden="true"><img src="images/app-davinci.png" alt="" width="88" height="88" loading="lazy" decoding="async"><img src="images/app-premiere.png" alt="" width="88" height="88" loading="lazy" decoding="async"><img src="images/app-photoshop.png" alt="" width="88" height="88" loading="lazy" decoding="async"><img src="images/app-finalcut.png" alt="" width="88" height="88" loading="lazy" decoding="async"><img src="images/app-blender.png" alt="" width="88" height="88" loading="lazy" decoding="async"></div>
         <h3>Per-app automation</h3>
-        <p>Assign a fan profile to any app. It switches the moment that app opens or quits. Free includes 1 automation and 2 profile slots — Pro is unlimited, with priority ordering when profiles overlap.</p>
+        <p>Assign a fan profile to any app. It switches the moment that app opens or quits.</p>
       </div>
 
-      <div class="card features-card reveal d1">
-        <div class="features-icon">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <rect x="3" y="12" width="3.5" height="8" rx="1" fill="currentColor"/>
-            <rect x="10.25" y="6" width="3.5" height="14" rx="1" fill="currentColor"/>
-            <rect x="17.5" y="9" width="3.5" height="11" rx="1" fill="currentColor"/>
-          </svg>
-        </div>
+      <div class="card features-card reveal">
+        <dl class="features-visual features-readings" aria-hidden="true">
+          <div><dt>CPU</dt><dd>62°C</dd></div>
+          <div><dt>GPU</dt><dd>58°C</dd></div>
+          <div><dt>Battery</dt><dd>31°C</dd></div>
+          <div><dt>Power</dt><dd>18 W</dd></div>
+        </dl>
         <h3>Full sensor monitoring <span class="features-free-tag">Free, always</span></h3>
-        <p>CPU, GPU, battery, per-core temperatures, and live energy draw — measured and shown right in your menu bar.</p>
+        <p>Temperatures and live energy draw, right in your menu bar.</p>
       </div>
 
-      <div class="card features-card reveal d2">
-        <div class="features-icon">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <polyline points="3,16 8,12 12,14 16,7 21,4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <line x1="3" y1="20" x2="21" y2="20" stroke="currentColor" stroke-width="1.4" opacity="0.35"/>
+      <div class="card features-card reveal">
+        <div class="features-visual" aria-hidden="true">
+          <svg class="features-curve" viewBox="0 0 220 76" preserveAspectRatio="none" focusable="false">
+            <line x1="0" y1="75" x2="220" y2="75"></line>
+            <line x1="0" y1="38" x2="220" y2="38"></line>
+            <polyline points="0,68 44,62 88,48 132,26 176,6 220,6"></polyline>
+            <circle cx="44" cy="62" r="5"></circle>
+            <circle cx="88" cy="48" r="5"></circle>
+            <circle cx="132" cy="26" r="5"></circle>
+            <circle cx="176" cy="6" r="5"></circle>
           </svg>
         </div>
         <h3>Visual fan curves <span class="features-pro-tag">Pro</span></h3>
-        <p>Drag points on a live temperature-to-speed graph and watch it respond to your CPU, GPU, and battery in real time.</p>
+        <p>Drag points on a live temperature-to-speed graph.</p>
       </div>
 
-      <div class="card features-card reveal d3">
-        <div class="features-icon">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <rect x="4" y="4" width="16" height="5" rx="2" stroke="currentColor" stroke-width="1.6"/>
-            <rect x="4" y="10.5" width="16" height="5" rx="2" stroke="currentColor" stroke-width="1.6"/>
-            <rect x="4" y="17" width="10" height="3.5" rx="1.75" fill="currentColor"/>
-          </svg>
-        </div>
+      <div class="card features-card reveal">
+        <ul class="features-visual features-chips" aria-hidden="true">
+          <li>Gaming</li>
+          <li class="is-on">Calls</li>
+          <li>Rendering</li>
+        </ul>
         <h3>Fan profiles</h3>
-        <p>Save named speed profiles for gaming, calls, or rendering, then switch between them instantly. Free includes 2 slots, Pro is unlimited.</p>
+        <p>Save named speed profiles and switch between them instantly.</p>
       </div>
 
-      <div class="card features-card features-card-strip reveal d3">
-        <div class="features-icon">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
-            <path transform="translate(3,3) scale(0.75)" fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/>
-          </svg>
-        </div>
+      <div class="card features-card features-card-strip reveal">
         <div class="features-strip-text">
           <h3>Works on every Apple Silicon Mac</h3>
           <p>MacBreeze detects your hardware automatically, including fanless MacBook Air and Neo models, which get a free monitoring-only view.</p>
@@ -266,10 +275,10 @@
 <section id="app-profiles" class="showcase">
   <div class="showcase-inner">
     <div class="showcase-copy reveal">
-      <h2>Set it once. It runs itself.</h2>
-      <p class="showcase-lead">Pick a fan profile for any app — Premiere Pro, DaVinci Resolve, Photoshop, or whatever else tends to run hot. Choose whether it holds for as long as the app is running, or only while you’re actually working in it. MacBreeze switches the moment the app opens, switches back the moment you quit, and picks up apps that were already open when it started.</p>
-      <p class="showcase-lead">While an automation is driving your fans, the manual controls lock rather than accept a change the automation would overwrite a second later. Blast is the one exception — with a hot Mac in front of you, it still overrides everything.</p>
-      <p class="showcase-note">Free includes 1 active app automation. Pro unlocks unlimited automations, and lets you drag them into priority order — when two apps are open at once, the rule nearest the top wins.</p>
+      <h2>Give every app its own fan setup.</h2>
+      <p class="showcase-lead">Pick a fan profile for any app that runs hot. MacBreeze switches the moment the app opens and switches back the moment you quit.</p>
+      <p class="showcase-lead">While an automation is driving your fans, the manual controls lock. Blast is the one exception.</p>
+      <p class="showcase-note">Free includes 1 active app automation. Pro unlocks unlimited automations in priority order.</p>
       <p class="showcase-more"><a href="fan-speed-per-app.html">Set a fan speed for each app →</a></p>
     </div>
     <div class="showcase-diagram reveal d2">
@@ -316,77 +325,95 @@
 <section id="fan-demo" class="fan-demo">
   <div class="fan-demo-inner">
     <h2 class="fan-demo-heading reveal">Three ways to run your fans. One that overrides them.</h2>
-    <p class="fan-demo-subhead reveal">Auto leaves them to macOS. Manual pins a speed and holds it. Sensor follows a temperature curve you draw. Blast takes every fan to full until you let go, then hands them back exactly as you had them. Try it below — the readings are simulated, not your Mac.</p>
+    <p class="fan-demo-subhead reveal">Auto leaves them to macOS. Manual pins a speed. Sensor follows a curve you draw. Blast takes every fan to full. Try it below. The readings are simulated, not your Mac.</p>
 
-    <div class="fan-demo-stage reveal d2">
-      <div class="fan-demo-card" id="fan-demo-card">
-        <div class="fan-demo-card-row">
-          <span class="fan-demo-card-label">Fan mode</span>
-          <div class="fan-demo-modes" id="fan-demo-modes">
-            <button class="fan-demo-mode active" data-mode="auto" type="button">Auto</button>
-            <span class="fan-demo-modes-sep">|</span>
-            <button class="fan-demo-mode" data-mode="manual" type="button">Manual</button>
-            <span class="fan-demo-modes-sep">|</span>
-            <button class="fan-demo-mode" data-mode="sensor" type="button">Sensor</button>
-          </div>
+    <div class="fan-demo-stage">
+      <div class="fan-demo-window" id="fan-demo-card">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="fan-demo-heat" gradientUnits="userSpaceOnUse" x1="0" y1="44.0" x2="0" y2="0.0">
+              <stop offset="0.357" class="fan-demo-heat-cool"></stop>
+              <stop offset="0.5" class="fan-demo-heat-warm"></stop>
+              <stop offset="0.643" class="fan-demo-heat-warm"></stop>
+              <stop offset="0.786" class="fan-demo-heat-hot"></stop>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="fan-demo-titlebar" aria-hidden="true">
+          <span class="fan-demo-lights"><i></i><i></i><i></i></span>
+          <span>MacBreeze</span>
         </div>
+        <div class="fan-demo-shell">
+          <nav class="fan-demo-sidebar" aria-label="App pages, shown further down this page">
+          <a class="fan-demo-nav is-current" href="#tour" aria-current="page"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><path d="M8 8l2.6-3M4 8h1M12 8h-1M8 4V3"/></svg><span>Overview</span></a>
+          <a class="fan-demo-nav" href="#tour" data-tour="profiles"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.4"/><circle cx="8" cy="6.4" r="2.1"/><path d="M4 12.3c.8-1.6 2.3-2.3 4-2.3s3.2.7 4 2.3"/></svg><span>Profiles</span></a>
+          <a class="fan-demo-nav" href="#tour" data-tour="automations"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 1.8 3.6 9h3.7L6.8 14.2 12.4 7H8.6z"/></svg><span>App Automations</span></a>
+          <a class="fan-demo-nav" href="#tour" data-tour="safety"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.8 13 3.6v4.1c0 3-2.1 5.3-5 6.5-2.9-1.2-5-3.5-5-6.5V3.6z"/><path d="M8 5.2v3.4M8 10.7v.3"/></svg><span>Safety</span></a>
+          <a class="fan-demo-nav" href="#tour" data-tour="preferences"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5h7M12 4.5h1.5M2.5 8h1.5M6.5 8h7M2.5 11.5h6M11 11.5h2.5"/><circle cx="10.7" cy="4.5" r="1.3"/><circle cx="5.2" cy="8" r="1.3"/><circle cx="9.7" cy="11.5" r="1.3"/></svg><span>Preferences</span></a>
+          </nav>
+          <div class="fan-demo-page">
+            <p class="fan-demo-banner" id="fan-demo-banner" hidden>Auto-Blast safety net is active: temperatures are still too high, so every fan is held at full speed until it cools down. Mode changes are blocked meanwhile.</p>
 
-        <div class="fan-demo-control" id="fan-demo-control">
-          <div class="fan-demo-slider-row" id="fan-demo-slider-row" hidden>
-            <div class="fan-demo-slider" id="fan-demo-slider">
-              <div class="fan-demo-slider-fill" id="fan-demo-slider-fill"></div>
-              <div class="fan-demo-slider-knob" id="fan-demo-slider-knob"></div>
+            <div class="fan-demo-section">
+              <div class="fan-demo-section-head"><h3>Temperatures</h3><span>Last 5 minutes</span></div>
+              <div class="fan-demo-temp-cards">
+            <div class="fan-demo-temp-card">
+              <div class="fan-demo-temp-head"><strong>CPU</strong><span id="fan-demo-cpu-stats"></span></div>
+              <div class="fan-demo-temp-body">
+                <div><strong class="fan-demo-temp-value" id="fan-demo-cpu" data-level="Normal">48°C</strong><span class="fan-demo-temp-level" id="fan-demo-cpu-level" data-level="Normal">Normal</span></div>
+                <svg class="fan-demo-trend" viewBox="0 0 200 44" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path class="fan-demo-trend-wash" id="fan-demo-cpu-wash"></path>
+                  <line class="fan-demo-trend-avg" id="fan-demo-cpu-avg" x1="0" x2="200"></line>
+                  <path class="fan-demo-trend-line" id="fan-demo-cpu-line"></path>
+                </svg>
+              </div>
             </div>
-            <div class="fan-demo-stat-panel">
-              <div class="fan-demo-stat"><span>Speed</span><strong id="fan-demo-manual-speed">45%</strong></div>
+            <div class="fan-demo-temp-card">
+              <div class="fan-demo-temp-head"><strong>GPU</strong><span id="fan-demo-gpu-stats"></span></div>
+              <div class="fan-demo-temp-body">
+                <div><strong class="fan-demo-temp-value" id="fan-demo-gpu" data-level="Normal">48°C</strong><span class="fan-demo-temp-level" id="fan-demo-gpu-level" data-level="Normal">Normal</span></div>
+                <svg class="fan-demo-trend" viewBox="0 0 200 44" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path class="fan-demo-trend-wash" id="fan-demo-gpu-wash"></path>
+                  <line class="fan-demo-trend-avg" id="fan-demo-gpu-avg" x1="0" x2="200"></line>
+                  <path class="fan-demo-trend-line" id="fan-demo-gpu-line"></path>
+                </svg>
+              </div>
+            </div>
+              </div>
+              <div class="fan-demo-tiles">
+                <div class="fan-demo-tile"><span>Battery</span><strong id="fan-demo-battery" data-level="Normal">31°C</strong></div>
+                <div class="fan-demo-tile"><span>Wi-Fi</span><strong id="fan-demo-wifi" data-level="Normal">38°C</strong></div>
+                <div class="fan-demo-tile"><span>Power Draw</span><strong id="fan-demo-power">14.2 W</strong></div>
+                <div class="fan-demo-tile"><span>Battery Drain</span><strong class="is-muted">Plugged in</strong></div>
+              </div>
+            </div>
+
+            <div class="fan-demo-section">
+              <div class="fan-demo-section-head">
+                <h3>Fans</h3>
+                <div class="fan-demo-fans-actions">
+                  <button class="fan-demo-action is-on" id="fan-demo-link" type="button" aria-pressed="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.6"/><path d="M6.8 9.2 9.2 6.8M7.2 5.6l.8-.8a1.9 1.9 0 0 1 2.7 2.7l-.8.8M8.8 10.4l-.8.8a1.9 1.9 0 0 1-2.7-2.7l.8-.8"/></svg><span class="fan-demo-action-text">Linked Fans</span></button>
+                  <button class="fan-demo-action" id="fan-demo-blast" type="button" aria-pressed="false" title="Force every fan to full speed immediately"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.6 1c.4 2.4-.9 3.5-2 4.8C5.5 7 4 8.4 4 10.4 4 13 5.9 15 8.2 15c2.4 0 4-1.9 4-4.3 0-1.7-.8-3.1-1.5-4-.2 1-.7 1.7-1.4 2.1.3-2.8-.2-5.8-2.7-7.8z"/></svg><span class="fan-demo-action-text">Blast</span></button>
+                </div>
+              </div>
+              <div class="fan-demo-fans" id="fan-demo-fans"></div>
             </div>
           </div>
-
-          <div class="fan-demo-curve" id="fan-demo-curve" hidden>
-            <svg class="fan-demo-curve-svg" viewBox="0 0 300 120" focusable="false" aria-hidden="true">
-              <line x1="0" y1="90" x2="300" y2="90" class="fan-demo-curve-grid"></line>
-              <line x1="0" y1="60" x2="300" y2="60" class="fan-demo-curve-grid"></line>
-              <line x1="0" y1="30" x2="300" y2="30" class="fan-demo-curve-grid"></line>
-              <polyline id="fan-demo-curve-line" points="10,102.2 85.6,88.8 155.6,67.7 225.6,33.1 290,12" class="fan-demo-curve-line"></polyline>
-              <line id="fan-demo-curve-marker-line" x1="122" y1="0" x2="122" y2="120" class="fan-demo-curve-marker-line"></line>
-              <circle id="fan-demo-curve-marker-dot" cx="122" cy="76.1" r="6" class="fan-demo-curve-marker-dot"></circle>
-            </svg>
-            <div class="fan-demo-stat-panel">
-              <div class="fan-demo-stat"><span>Speed</span><strong id="fan-demo-curve-speed">33%</strong></div>
-            </div>
-          </div>
-
-          <p class="fan-demo-control-note" id="fan-demo-control-note" hidden>
-            <span class="fan-demo-live-dot" id="fan-demo-live-dot" aria-hidden="true"></span>
-            Speed follows the system automatically.
-          </p>
         </div>
-
-        <div class="fan-demo-tiles fan-demo-tiles-temps">
-          <div class="fan-demo-tile"><span>CPU</span><strong id="fan-demo-cpu">98°F</strong></div>
-          <div class="fan-demo-tile"><span>GPU</span><strong id="fan-demo-gpu">94°F</strong></div>
-        </div>
-
-        <div class="fan-demo-tiles">
-          <div class="fan-demo-tile"><span>Left</span><strong id="fan-demo-left">1,745</strong> RPM</div>
-          <div class="fan-demo-tile"><span>Right</span><strong id="fan-demo-right">1,751</strong> RPM</div>
-        </div>
-
-        <button class="fan-demo-blast" id="fan-demo-blast" type="button">Blast</button>
-
-        <div class="fan-demo-automation-row">
-          <span class="fan-demo-card-label">Simulate an app</span>
-          <div class="fan-demo-apps" id="fan-demo-apps">
-            <button class="fan-demo-app active" data-app="none" type="button">None</button>
-            <button class="fan-demo-app" data-app="resolve" type="button"><img src="images/app-davinci.png" alt="" class="fan-demo-app-icon" width="88" height="88" loading="lazy" decoding="async">DaVinci Resolve</button>
-            <button class="fan-demo-app" data-app="blender" type="button"><img src="images/app-blender.png" alt="" class="fan-demo-app-icon" width="88" height="88" loading="lazy" decoding="async">Blender</button>
-            <button class="fan-demo-app" data-app="ai" type="button"><img src="images/app-claude.png" alt="" class="fan-demo-app-icon" width="88" height="88" loading="lazy" decoding="async">Claude</button>
-          </div>
-        </div>
-        <p class="fan-demo-lock-note" id="fan-demo-lock-note" hidden>Locked by App Automation — <strong id="fan-demo-lock-app"></strong> is running.</p>
       </div>
 
-      <p class="fan-demo-caption" id="fan-demo-caption">Auto — macOS drives the fans on its own.</p>
+      <div class="fan-demo-under">
+        <p class="fan-demo-caption" id="fan-demo-caption" aria-live="polite">Auto: macOS drives the fans on its own.</p>
+        <div class="fan-demo-apps-row">
+          <span id="fan-demo-apps-label">Simulate an app</span>
+          <div class="fan-demo-apps" id="fan-demo-apps" role="group" aria-labelledby="fan-demo-apps-label">
+            <button class="fan-demo-app active" data-app="none" type="button" aria-pressed="true">None</button>
+          <button class="fan-demo-app" data-app="resolve" type="button" aria-pressed="false"><img src="images/app-davinci.png" alt="" class="fan-demo-app-icon" width="88" height="88" loading="lazy" decoding="async">DaVinci Resolve</button>
+          <button class="fan-demo-app" data-app="blender" type="button" aria-pressed="false"><img src="images/app-blender.png" alt="" class="fan-demo-app-icon" width="88" height="88" loading="lazy" decoding="async">Blender</button>
+          <button class="fan-demo-app" data-app="ai" type="button" aria-pressed="false"><img src="images/app-claude.png" alt="" class="fan-demo-app-icon" width="88" height="88" loading="lazy" decoding="async">Claude</button>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -398,7 +425,7 @@
       <div class="tour-tabs reveal" role="tablist" aria-label="App views">
         <button class="tour-tab active" data-tour="overview" role="tab" aria-selected="true">
           <span class="tour-tab-title">Overview</span>
-          <span class="tour-tab-desc">Live temps, fan RPMs, and mode — all in one glance.</span>
+          <span class="tour-tab-desc">Live temps, fan RPMs, and mode, all in one glance.</span>
         </button>
         <button class="tour-tab" data-tour="menubar" role="tab" aria-selected="false">
           <span class="tour-tab-title">Menu Bar</span>
@@ -435,20 +462,20 @@
 
 <section id="pricing" class="pricing">
   <div class="pricing-inner">
-    <h2 class="pricing-heading">Simple pricing. Own it once.</h2>
-    <p class="pricing-subhead">No subscription. Monitoring and fan control stay free for everyone — these two plans lift the limits on profiles and per-app automations, and add visual sensor curves.</p>
+    <h2 class="pricing-heading">Pay once and keep it.</h2>
+    <p class="pricing-subhead">No subscription. Monitoring and fan control stay free for everyone. These two plans lift the limits on profiles and per-app automations, and add visual sensor curves.</p>
     <p class="pricing-fun" id="pricing-fun-mount"></p>
 
     <div class="pricing-grid">
       <div class="card pricing-card pricing-card-featured reveal d1">
         <span class="pricing-badge">Most popular</span>
         <h3 class="pricing-plan">Pro</h3>
-        <p class="pricing-price"><span class="pricing-price-amount">$15</span></p>
+        <p class="pricing-price"><span class="pricing-price-original" data-was="single" hidden></span><span class="pricing-price-amount" data-price="single">$15</span></p>
         <p class="pricing-tagline">One Mac, forever.</p>
 
         <ul class="pricing-features">
           <li>Full monitoring, manual fan control, and Auto-Blast</li>
-          <li>Visual sensor curves — drag temperature-to-speed graphs</li>
+          <li>Visual sensor curves: drag temperature-to-speed graphs</li>
           <li>Unlimited fan profiles</li>
           <li>Unlimited per-app automations, with priority ordering</li>
           <li>Custom overheat threshold</li>
@@ -460,8 +487,8 @@
 
       <div class="card pricing-card reveal d2">
         <h3 class="pricing-plan">4-Pack</h3>
-        <p class="pricing-price"><span class="pricing-price-original">$60</span><span class="pricing-price-amount">$45</span></p>
-        <p class="pricing-tagline">Up to 4 Macs at once — 4 for the price of 3.</p>
+        <p class="pricing-price"><span class="pricing-price-original" data-list="pack4">$60</span><span class="pricing-price-original" data-was="pack4" hidden></span><span class="pricing-price-amount" data-price="pack4">$45</span></p>
+        <p class="pricing-tagline">Up to 4 Macs at once, 4 for the price of 3.</p>
 
         <ul class="pricing-features">
           <li>Everything in Pro</li>
@@ -472,104 +499,8 @@
         <a href="#" class="btn btn-ghost btn-block buy-link pricing-cta" data-product="pack4">Get the 4-pack</a>
       </div>
     </div>
+    <p class="pricing-free-note">The free version is not a demo. It keeps working for as long as you want it.</p>
     <p class="pricing-more"><a href="pricing.html">See the full feature breakdown by plan →</a></p>
-  </div>
-</section>
-
-<section id="compare" class="compare">
-  <div class="compare-inner">
-    <h2 class="compare-heading" id="compare-heading">Free vs. Pro</h2>
-    <p class="compare-subhead">Every feature, side by side. The free version is not a demo — it keeps working for as long as you want it.</p>
-
-    <div class="compare-table-wrap reveal">
-      <table class="compare-table" aria-labelledby="compare-heading">
-        <thead>
-          <tr>
-            <th scope="col" class="compare-th-feature"><span class="compare-sr-only">Feature</span></th>
-            <th scope="col">Free</th>
-            <th scope="col" class="compare-th-pro">Pro</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="compare-row">
-            <th scope="row">Full sensor monitoring &amp; menu bar readout</th>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Fanless Mac experience</th>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Manual fan control</th>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Blast mode &amp; Auto-Blast safety net</th>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Profiles</th>
-            <td class="compare-cell-text">2 slots</td>
-            <td class="compare-cell-text compare-cell-pro">Unlimited</td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Per-app automations</th>
-            <td class="compare-cell-text">1 active</td>
-            <td class="compare-cell-text compare-cell-pro">Unlimited</td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Visual sensor curves</th>
-            <td>
-              <span class="compare-icon compare-icon-no" aria-hidden="true"></span>
-              <span class="compare-sr-only">Not included</span>
-            </td>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-          </tr>
-          <tr class="compare-row">
-            <th scope="row">Overheat notifications, custom threshold</th>
-            <td>
-              <span class="compare-icon compare-icon-no" aria-hidden="true"></span>
-              <span class="compare-sr-only">Not included</span>
-            </td>
-            <td>
-              <span class="compare-icon compare-icon-yes" aria-hidden="true"></span>
-              <span class="compare-sr-only">Included</span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
   </div>
 </section>
 
@@ -588,7 +519,7 @@
         </h3>
         <div class="faq-content-wrap" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
           <div class="faq-content-inner">
-            <p>Controlling fan speed needs a small privileged helper — macOS’s standard way of allowing safe, limited hardware access. MacBreeze installs it with one click and one password prompt, the same dialog you’d see installing any Mac utility. Monitoring alone needs no special access at all.</p>
+            <p>Controlling fan speed needs a small privileged helper, macOS’s standard way of allowing safe, limited hardware access. MacBreeze installs it with one click and one password prompt, the same dialog you’d see installing any Mac utility. Monitoring alone needs no special access at all.</p>
           </div>
         </div>
       </div>
@@ -631,7 +562,7 @@
         </h3>
         <div class="faq-content-wrap" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
           <div class="faq-content-inner">
-            <p>Your license works on one Mac at a time, and moving it is free — just sign in on the new machine, as often as you like, as long as it can check in online. You can also link a license permanently to one Mac for full offline use, but that’s irreversible: that Mac keeps its slot forever, so if it’s sold or replaced the slot goes with it, and a linked license can no longer be refunded. On a 4-Pack each Mac is linked separately, and if you link all four the license is frozen — no Mac can be added, removed or swapped after that.</p>
+            <p>Your license works on one Mac at a time, and moving it is free: just sign in on the new machine, as often as you like, as long as it can check in online. You can also link a license permanently to one Mac for full offline use, but that’s irreversible: that Mac keeps its slot forever, so if it’s sold or replaced the slot goes with it, and a linked license can no longer be refunded. On a 4-Pack each Mac is linked separately, and if you link all four the license is frozen: no Mac can be added, removed or swapped after that.</p>
           </div>
         </div>
       </div>
@@ -646,7 +577,7 @@
         <div class="faq-content-wrap" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5">
           <div class="faq-content-inner">
             <p>Yes. Email us within 14 days of buying and we’ll refund you in full, no questions asked. There’s also a 14-day free trial before you pay anything, so you can check MacBreeze works on your Mac first.</p>
-            <p>One exception: if you permanently link a Mac for offline use, that licence is no longer refundable. Linking is irreversible and leaves MacBreeze unlocked on that machine forever, with nothing left for us to take back. On a 4-Pack this applies to the whole licence — linking any one of the four ends the refund for all of them.</p>
+            <p>One exception: if you permanently link a Mac for offline use, that licence is no longer refundable. Linking is irreversible and leaves MacBreeze unlocked on that machine forever, with nothing left for us to take back. On a 4-Pack this applies to the whole licence: linking any one of the four ends the refund for all of them.</p>
             <p>You never have to link a Mac. It’s optional, MacBreeze works normally without it, and the app explains the consequences and asks you to confirm before anything happens.</p>
           </div>
         </div>
@@ -665,6 +596,20 @@
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="closing-inner">
+    <div>
+      <h2 class="closing-heading">Try it on your Mac.</h2>
+      <p class="closing-note">Free to download and free to keep. Every install starts with 14 days of Pro, no card required.</p>
+      <p class="closing-note">macOS 14 Sonoma or later · Apple Silicon</p>
+    </div>
+    <div class="closing-actions">
+      <a href="#" class="btn btn-primary download-link">Download Free</a>
+      <a href="#pricing" class="btn btn-ghost">See pricing</a>
     </div>
   </div>
 </section>
