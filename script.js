@@ -1083,12 +1083,86 @@ document.querySelectorAll(".buy-link").forEach((el) => {
 // different and much later number. Nothing about the person is recorded, only the count.
 const DOWNLOAD_URL = "https://license.macbreeze.app/download";
 
-document.querySelectorAll(".download-link").forEach((el) => {
-  el.addEventListener("click", (e) => {
-    e.preventDefault();
-    window.location.href = DOWNLOAD_URL;
+// A phone cannot open a Mac app, so there the same buttons hand over the site's address instead:
+// through the phone's own share sheet (AirDrop, Quick Share, Mail, Messages), or as a copied link
+// where the browser has no share sheet, as in the one inside Android apps.
+// An iPad says it is a Mac. `standalone` exists only on iPhone and iPad, so a Mac with a touch
+// screen is still taken for the Mac it is.
+const SITE_URL = "https://macbreeze.app/";
+const onPhone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent)
+  || (navigator.maxTouchPoints > 1 && "standalone" in navigator);
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch { /* no clipboard access here: the older way still works in many of these browsers */ }
+  const field = document.createElement("textarea");
+  field.value = text;
+  field.readOnly = true;
+  field.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+  document.body.append(field);
+  field.select();
+  const copied = document.execCommand("copy");
+  field.remove();
+  return copied;
+}
+
+if (onPhone) {
+  const label = "Send to my Mac";
+  const links = [...document.querySelectorAll(".download-link")];
+  const announcer = document.createElement("p");
+  announcer.className = "holiday-sr-only";
+  announcer.setAttribute("role", "status");
+  document.body.append(announcer);
+  let restore = 0;
+
+  const report = (el, copied) => {
+    const inBar = el.classList.contains("nav-cta");
+    const full = copied ? "Link copied. Open it on your Mac." : "Open macbreeze.app on your Mac";
+    clearTimeout(restore);
+    links.forEach((link) => { link.textContent = label; });
+    el.textContent = inBar ? (copied ? "Link copied" : "macbreeze.app") : full;
+    announcer.textContent = full;
+    restore = setTimeout(() => { el.textContent = label; announcer.textContent = ""; }, 4000);
+  };
+
+  links.forEach((el) => {
+    el.textContent = label;
+    el.href = SITE_URL; // a long press must not lead to the Mac file either
+    el.addEventListener("click", async (e) => {
+      e.preventDefault();
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "MacBreeze for your Mac", text: "Open this on your Mac to download MacBreeze.", url: SITE_URL });
+          return;
+        } catch (error) {
+          if (error.name === "AbortError") return; // the sheet was closed: nothing to say
+        }
+      }
+      report(el, await copyText(SITE_URL));
+    });
   });
-});
+
+  // One such button on a screen is enough: the one in the bar waits until the big ones are out of sight.
+  const bar = document.querySelector(".nav-cta");
+  const big = links.filter((el) => el !== bar);
+  if (bar && big.length) {
+    const inView = new Set();
+    const watcher = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => { inView[entry.isIntersecting ? "add" : "delete"](entry.target); });
+      bar.style.visibility = inView.size ? "hidden" : "";
+    });
+    big.forEach((el) => watcher.observe(el));
+  }
+} else {
+  document.querySelectorAll(".download-link").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.location.href = DOWNLOAD_URL;
+    });
+  });
+}
 
 document.querySelectorAll(".tour-tab").forEach((tab) => {
   tab.addEventListener("click", () => {
