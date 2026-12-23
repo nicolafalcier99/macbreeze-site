@@ -37,8 +37,10 @@ const PAYMENT_LINKS = {
 // promotion code below is filled in, so the site never shows a price that checkout would not
 // charge: put a code here only after trying it on both checkout pages. In Stripe it runs out
 // later than the sale does here, so nobody who still saw the price is refused at the till.
-// The theme still switches on for the same dates without a code.
+// The theme still switches on for the same dates without a code, and every year. The sale is for
+// saleYear only: the code is dead afterwards, and next Christmas must not show its prices again.
 const HOLIDAY = {
+  saleYear: 2026,
   month: 12,
   firstDay: 23,
   lastDay: 25,
@@ -48,23 +50,22 @@ const HOLIDAY = {
   banner: (code) => `Holiday sale: 40% off with code ${code}, through December 25, New York time.`,
 };
 
-function newYorkMonthDay() {
+function newYorkDate() {
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/New_York",
+    year: "numeric",
     month: "numeric",
     day: "numeric",
   }).formatToParts(new Date());
   const value = (type) => Number(parts.find((p) => p.type === type).value);
-  return { month: value("month"), day: value("day") };
+  return { year: value("year"), month: value("month"), day: value("day") };
 }
 
 const holidayPreview = new URLSearchParams(window.location.search).get("holiday") === "preview";
-const inHolidayWindow = (() => {
-  const today = newYorkMonthDay();
-  return today.month === HOLIDAY.month && today.day >= HOLIDAY.firstDay && today.day <= HOLIDAY.lastDay;
-})();
+const today = newYorkDate();
+const inHolidayWindow = today.month === HOLIDAY.month && today.day >= HOLIDAY.firstDay && today.day <= HOLIDAY.lastDay;
 const holidayThemeOn = inHolidayWindow || holidayPreview;
-const holidaySaleLive = Boolean(HOLIDAY.code) && holidayThemeOn;
+const holidaySaleLive = Boolean(HOLIDAY.code) && today.year === HOLIDAY.saleYear && holidayThemeOn;
 
 // Holiday trees: pictures rendered needle by needle, loaded only while the theme is on.
 const holidayTree = (kind, flipped) => `<img src="images/holiday-tree-${kind}.webp" width="480" height="720" alt="" decoding="async"${flipped ? ' class="is-flipped"' : ""}>`;
