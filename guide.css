@@ -109,7 +109,7 @@
   color: var(--color-text-secondary);
 }
 .legal-inner h2 {
-  font-size: var(--font-size-h3);
+  font-size: 1.5rem;
   margin: var(--space-6) 0 var(--space-2);
 }
 .legal-inner p {
@@ -203,6 +203,10 @@
 @media (max-width: 600px) {
   .nav-links a:not(.nav-cta) {
     display: none;
+  }
+  /* The page title is only 28px here, so the section headings stay a clear step below it. */
+  .legal-inner h2 {
+    font-size: 1.375rem;
   }
 }
 
